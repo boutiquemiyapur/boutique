@@ -50,6 +50,7 @@ interface StoreContextType {
   saleCampaigns: SaleCampaign[];
   saleSlug: string | null;
   categories: StoreCategory[];
+  categoryStatus: 'loading' | 'ready' | 'error';
   catalogStatus: 'loading' | 'ready' | 'error';
   cartIssue: string | null;
   cart: CartItem[];
@@ -235,6 +236,10 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   const [saleSlug, setSaleSlug] = useState<string | null>(null);
   const [catalogReferenceIds, setCatalogReferenceIds] = useState<string[]>([]);
   const [categories, setCategories] = useState<StoreCategory[]>([]);
+  const [categoryStatus, setCategoryStatus] = useState<'loading' | 'ready' | 'error'>('loading');
+  // The once-registered history listener must read the latest category snapshot.
+  const categoriesRef = useRef(categories);
+  categoriesRef.current = categories;
   const [regularCatalogStatus, setCatalogStatus] = useState<'loading' | 'ready' | 'error'>('loading');
   const catalogStatus = regularCatalogStatus === 'ready' ? saleStatus : regularCatalogStatus;
 
@@ -293,13 +298,14 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   useEffect(() => cmsRepository.subscribeToCategories(
     (nextCategories) => {
       setCategories(nextCategories);
+      setCategoryStatus('ready');
       const [first, second] = window.location.pathname.replace(/^\/+|\/+$/g, '').split('/');
       if (first === 'collections' && second) {
         const category = categoryFromSlug(second, nextCategories);
         if (category) { setFilters((current) => ({ ...current, category, searchQuery: '' })); setActiveView('shop'); }
       }
     },
-    (error) => console.warn('Category listener failed.', error)
+    (error) => { setCategoryStatus('error'); console.warn('Category listener failed.', error); }
   ), []);
 
   const resetPrivateState = (session: AuthSession = null) => {
@@ -1008,7 +1014,7 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     if (first === 'order-confirmation' && second) { setSelectedTrackingOrderId(decodeURIComponent(second)); setActiveView('order-confirmation'); return; }
     if (first === 'orders' && second) { setSelectedTrackingOrderId(decodeURIComponent(second)); setActiveView('order-tracking'); return; }
     if (first === 'collections' && second) {
-      const category = categoryFromSlug(second, categories);
+      const category = categoryFromSlug(second, categoriesRef.current);
       if (category) { setFilters((current) => ({ ...current, category, searchQuery: '' })); setActiveView('shop'); return; }
     }
     setActiveView(paths[first] || 'not-found');
@@ -1028,7 +1034,7 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
         privateDataError,
         authSession,
         products,
-        categories,
+        categories, categoryStatus,
         catalogStatus,
         cartIssue,
         cart,

@@ -4,6 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "test:home-collections": "node --import tsx --test scripts/home-collections.test.ts",
+    "test:home-collections-browser": "node scripts/home-collections-browser.test.mjs",
     "test:sale-campaigns": "node --import tsx --test scripts/sale-campaigns.test.ts scripts/sale-campaigns-api.test.mjs",
     "test:sale-campaigns-browser": "node scripts/sale-campaigns-browser.test.mjs",
     "test:product-pricing": "node --import tsx --test scripts/product-pricing.test.ts",

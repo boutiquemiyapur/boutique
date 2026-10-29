@@ -35,7 +35,7 @@ export const home=()=>renderToStaticMarkup(React.createElement(StorefrontHomePag
 `},outfile,bundle:true,format:'esm',platform:'node',packages:'external',plugins:[{name:'shopping-boundaries',setup(b){
 b.onResolve({filter:/^motion\/react$/},args=> /WishlistDrawer|CartDrawer/.test(args.importer)?{path:'motion',namespace:'fixture'}:undefined);
 b.onResolve({filter:/^react$/},args=> /StoreContext|ProductImage|useNavigationScroll|CheckoutPage/.test(args.importer)?{path:'hooks',namespace:'fixture'}:undefined);
-b.onResolve({filter:/context\/StoreContext$/},args=> /StorefrontHomePage|FeaturedGrid|HeroBanner|CustomTailoringBanner|Header|WishlistPage|WishlistDrawer|WishlistReferenceNotice|ProductCard|CartDrawer|CartPage|CheckoutPage|SaleOfferBadge|SaleCampaignPage/.test(args.importer)?{path:'context',namespace:'fixture'}:undefined);
+b.onResolve({filter:/context\/StoreContext$/},args=> /StorefrontHomePage|ShopByCollection|FeaturedGrid|HeroBanner|CustomTailoringBanner|Header|WishlistPage|WishlistDrawer|WishlistReferenceNotice|ProductCard|CartDrawer|CartPage|CheckoutPage|SaleOfferBadge|SaleCampaignPage/.test(args.importer)?{path:'context',namespace:'fixture'}:undefined);
 b.onResolve({filter:/hooks\/useCampaignCatalog$/},()=>({path:'campaigns',namespace:'fixture'}));
 b.onResolve({filter:/firebase\/auth$/},()=>({path:'auth',namespace:'fixture'}));
 b.onResolve({filter:/firebase\/config$/},()=>({path:'config',namespace:'fixture'}));
