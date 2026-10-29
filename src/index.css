@@ -83,6 +83,26 @@ input:focus, select:focus, textarea:focus { border-color: #244a78 !important; bo
 .border-\[\#8B1E3F\], .hover\:border-\[\#8B1E3F\]:hover { border-color: #17335c !important; }
 .border-\[\#E6D5B8\], .border-\[\#C5A059\], .border-\[\#ddd7cf\], .border-\[\#cfc6bd\] { border-color: #d9d4c8 !important; }
 
+/* Hide only the collection row's scrollbar; retain native scrolling and focus. */
+.collection-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.collection-scroll::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Tighten only the product section immediately following homepage collections. */
+.home-collections + .home-product-discovery { padding-top: 2rem; }
+@media (min-width: 40rem) {
+  .home-collections + .home-product-discovery { padding-top: 2.5rem; }
+}
+@media (min-width: 64rem) {
+  .home-collections + .home-product-discovery { padding-top: 3rem; }
+}
+
 /* Custom smooth scrollbar */
 ::-webkit-scrollbar {
   width: 6px;

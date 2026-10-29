@@ -83,6 +83,12 @@ try {
   assert.equal(await evaluate(`document.querySelector(${JSON.stringify(links + ' img')}).getAttribute('src')`), '/image/category-0.svg');
   assert.equal(await evaluate(`document.querySelectorAll(${JSON.stringify(links)})[1].querySelector('img').getAttribute('src')`), '/image/product-1.svg');
   assert.equal(await evaluate(`(()=>{const row=document.querySelector('[aria-label="Browse collections"]');return [...row.querySelectorAll('a')].every(a=>a.scrollWidth<=a.clientWidth)&&document.documentElement.scrollWidth<=innerWidth})()`), true);
+  const layout = await evaluate(`(()=>{const row=document.querySelector('[aria-label="Browse collections"]');const section=row.closest('section');return {scrollbar:getComputedStyle(row).scrollbarWidth,webkitScrollbar:getComputedStyle(row,'::-webkit-scrollbar').display,scrollbarHeight:row.offsetHeight-row.clientHeight,overflow:getComputedStyle(row).overflowX,rowBottom:getComputedStyle(row).paddingBottom,collectionBottom:getComputedStyle(section.firstElementChild).paddingBottom,productTop:getComputedStyle(section.nextElementSibling).paddingTop,productBottom:getComputedStyle(section.nextElementSibling).paddingBottom}})()`);
+  assert.equal(layout.scrollbar, 'none'); assert.equal(layout.webkitScrollbar, 'none'); assert.equal(layout.scrollbarHeight, 0);
+  assert.equal(layout.overflow, 'auto'); assert.equal(layout.rowBottom, '4px');
+  assert.equal(layout.collectionBottom, width < 640 ? '12px' : width < 1024 ? '16px' : '20px');
+  assert.equal(layout.productTop, width < 640 ? '32px' : width < 1024 ? '40px' : '48px');
+  assert.equal(layout.productBottom, width < 640 ? '64px' : '80px');
   const rowBox = await evaluate(`(()=>{const r=document.querySelector('[aria-label="Browse collections"]').getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height}})()`);
   if (width < 768) {
    const x = Math.round(rowBox.x + rowBox.width - 20), y = Math.round(rowBox.y + rowBox.height - 40);
@@ -97,6 +103,24 @@ try {
   else await evaluate(`document.querySelector('[aria-label="Browse collections"]').scrollBy({left:200})`);
   await wait(`document.querySelector('[aria-label="Browse collections"]').scrollLeft>0`);
   await evaluate(`document.querySelector('[aria-label="Browse collections"]').scrollLeft=0`);
+  await evaluate(`document.querySelector('[aria-label="Browse collections"]').focus()`);
+  for (let key = 0; key < 8; key++) {
+   await command('Input.dispatchKeyEvent', { type: 'keyDown', key: 'ArrowRight', code: 'ArrowRight', windowsVirtualKeyCode: 39 });
+   await command('Input.dispatchKeyEvent', { type: 'keyUp', key: 'ArrowRight', code: 'ArrowRight', windowsVirtualKeyCode: 39 });
+   await delay(25);
+  }
+  await wait(`document.querySelector('[aria-label="Browse collections"]').scrollLeft>0`);
+  await evaluate(`document.querySelector('[aria-label="Browse collections"]').scrollLeft=0`);
+  if (width >= 768) {
+   await command('Input.dispatchMouseEvent', { type: 'mouseWheel', x: rowBox.x + rowBox.width / 2, y: rowBox.y + rowBox.height / 2, deltaX: 220, deltaY: 0 });
+   await wait(`document.querySelector('[aria-label="Browse collections"]').scrollLeft>0`);
+   await evaluate(`document.querySelector('[aria-label="Browse collections"]').scrollLeft=0`);
+  }
+  // Let native keyboard/wheel inertia finish before capturing the resting layout.
+  await evaluate(`document.querySelector('[aria-label="Browse collections"]').blur()`);
+  await delay(250);
+  await evaluate(`document.querySelector('[aria-label="Browse collections"]').scrollTo({left:0,behavior:'instant'})`);
+  await wait(`document.querySelector('[aria-label="Browse collections"]').scrollLeft===0`);
   const shot = await command('Page.captureScreenshot', { format: 'png' }); writeFileSync(resolve(cache, `collections-${width}.png`), Buffer.from(shot.data, 'base64'));
   for (let i = 0; i < 11; i++) {
    await evaluate(`document.querySelectorAll(${JSON.stringify(links)})[${i}].click()`);
@@ -107,11 +131,12 @@ try {
   // The history listener was created before categories loaded: exercise Forward too.
   await evaluate('history.forward()'); await wait("location.pathname==='/collections/collection-10'&&document.querySelector('h1')?.textContent==='Collection 10'");
   await command('Page.reload'); await wait("document.querySelector('h1')?.textContent==='Collection 10'");
-  console.log(width + 'px: layout, independent scroll, all category filters, Back/Forward and refresh passed');
+  console.log(width + 'px: hidden scrollbar, spacing, touch/buttons, keyboard/wheel scrolling, category filters, Back/Forward and refresh passed');
  }
  await command('Page.navigate', { url: 'http://127.0.0.1:9036/?holdCategories' });
  await wait("document.querySelector('[aria-label=\"Loading collections\"]')");
  assert.equal(await evaluate("document.body.textContent.includes('Crafted for every occasion')"), true);
+ assert.equal(await evaluate("getComputedStyle(document.querySelector('.home-product-discovery')).paddingTop"), '48px');
  await evaluate('emitCategories(fixtureCategories)'); await wait("document.querySelector('#home-collections-heading')");
  // Keyboard activation follows the same canonical category link as touch/mouse.
  await evaluate(`document.querySelector(${JSON.stringify(links)}).focus()`);
@@ -128,6 +153,7 @@ try {
  await evaluate('emitCategories(fixtureCategories.map(c=>({...c,isActive:false})))'); await wait("!document.querySelector('#home-collections-heading')");
  await evaluate('emitCategories(fixtureCategories.map(c=>({...c,isActive:true})))'); await wait(`document.querySelectorAll(${JSON.stringify(links)}).length===12`);
  await evaluate('emitCategories([])'); await wait("!document.querySelector('#home-collections-heading')");
+ assert.equal(await evaluate("getComputedStyle(document.querySelector('.home-product-discovery')).paddingTop"), '80px');
  await evaluate('emitCategories(fixtureCategories)'); await wait(`document.querySelectorAll(${JSON.stringify(links)}).length===11`);
  await evaluate(`document.querySelectorAll(${JSON.stringify(links)})[3].scrollIntoView()`);
  await wait(`document.querySelectorAll(${JSON.stringify(links)})[3].textContent.includes('Image unavailable')`);
