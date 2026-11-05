@@ -1,0 +1,6 @@
+# Private original captures stay local; publish only reviewed derivatives.
+/screenshots/admin/*.png
+
+# Local Python execution artifacts are not documentation deliverables.
+__pycache__/
+*.py[cod]

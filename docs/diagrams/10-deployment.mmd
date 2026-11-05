@@ -1,0 +1,23 @@
+%% AB Collection by Aadya | v1.0 review draft | 2026-11-04 | 7a8109d
+%% Local source behavior, not verified Production deployment.
+%% Source: vercel.json
+%% Source: firebase.json
+%% Source: vite.config.ts
+%% Source: scripts/check-vercel-function-budget.mjs
+flowchart TD
+  SHA["Approved source SHA and reviewed diff"] --> TEST["Typecheck isolated tests and function budget"]
+  TEST --> BUILD["Vite build and Firebase isolation validation"]
+  BUILD --> PREVIEW["Approved API-capable Preview with test services"]
+  PREVIEW --> OWNER["Owner review and release authorization"]
+  OWNER --> PROD["Vercel Production deployment - verified target"]
+  PROD --> STATIC["Static assets and SPA"]
+  PROD --> API["Twelve physical Node API functions"]
+  URL["admin sale-campaigns URL"] --> REWRITE["Rewrite dispatch to sales function"] --> API
+  SITE["sitemap.xml"] --> MAP["Rewrite to API sitemap"] --> API
+  OTHER["Frontend deep links"] --> SPA["Catch-all index.html"] --> STATIC
+  OWNER --> RULES["Separate approved Firebase rules and index deployment"]
+  OWNER --> HOOK["Verify webhook configuration and delivery"]
+  OWNER --> CRON["External scheduler configuration and backlog monitoring"]
+  PROD --> CHECK["Deployed SHA public routes and privacy-safe monitoring"]
+  CHECK --> ROLLBACK["Approved compatible code rollback if needed"]
+  ROLLBACK --> NOTE["Code rollback does not reverse database or provider effects"]

@@ -1,0 +1,36 @@
+%% AB Collection by Aadya | v1.0 review draft | 2026-11-04 | 7a8109d
+%% Local source behavior, not verified Production deployment.
+%% Source: api/payments/webhook.ts
+%% Source: api/payments/reconcile.ts
+%% Source: server/payments/service.ts
+%% Source: server/orders/cancellation.ts
+sequenceDiagram
+  participant R as Razorpay
+  participant W as Webhook handler
+  participant D as Firestore
+  participant P as Payment service
+  participant S as External scheduler
+  R->>W: Raw event bytes and HMAC signature
+  W->>W: Validate bounded raw body and signature before parse
+  W->>D: Read event identity and hash
+  alt New supported app event
+    W->>R: Fetch payment and provider order
+    W->>P: Attach mapping and synchronize evidence
+    P->>D: Transaction financial state and observer PENDING
+    W->>P: Observe refund evidence
+    W->>D: Mark observer DONE after success
+    W-->>R: received true
+  else Existing event with same hash
+    W->>P: Recover unfinished observer if needed
+    W-->>R: received true after successful recovery
+  else Hash conflict
+    W-->>R: Reject conflict
+  end
+  Note over W,R: Unsupported or non-app events can be recorded as ignored and acknowledged
+  Note over S,D: Scheduler deployment and delivery require owner verification
+  S->>P: GET reconcile with bearer CRON_SECRET
+  P->>D: Query up to five due attempts
+  P->>R: Observe provider mappings payments and refunds
+  P->>D: Apply evidence release eligible holds and recover cart
+  P->>D: Update nextCheckAt
+  Note over P,R: No automatic refund send and no payment capture API

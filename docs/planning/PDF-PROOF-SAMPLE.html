@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AB Collections Documentation Publishing Proof</title><link rel="stylesheet" href="PDF-PROOF-SAMPLE.css"></head>
+<body>
+<section class="page cover" id="cover">
+ <header><span class="brand">AB COLLECTIONS</span><span>Documentation programme / Phase 1</span></header>
+ <main class="content">
+  <p class="kicker">Developer handover / Publishing proof</p>
+  <h1>AB Collections<br>Project Documentation</h1>
+  <p class="intro">AB Collection by Aadya<br>A source-grounded handover for maintenance,<br>troubleshooting and future development.</p>
+  <div class="rule"></div>
+  <p>This three-page sample demonstrates the proposed publication style. It is a proof of layout and export quality, not the final technical architecture or operating manual.</p>
+  <div class="metadata">
+   <div><span>Document version</span><strong>0.1 / Review sample</strong></div>
+   <div><span>Prepared</span><strong>4 November 2026 / Asia/Calcutta</strong></div>
+   <div><span>Source baseline</span><strong>main / 7a8109d</strong></div>
+   <div><span>Project stack</span><strong>React / TypeScript / Vite</strong></div>
+   <div><span>Backend and services</span><strong>Vercel / Firebase / Razorpay / Cloudinary</strong></div>
+   <div><span>Verification scope</span><strong>Local source and publishing proof</strong></div>
+  </div>
+  <div class="notice"><strong>Evidence boundary</strong><br>Source implementation is distinct from deployed behaviour. Production configuration, ownership, live payments and refunds have not been verified by this proof. No customer data or credentials are included.</div>
+  <p class="small" style="margin-top:6mm">Continue to <a href="#contents">contents and architecture</a>.</p>
+ </main>
+ <footer><span>Review sample / Not final documentation</span><span>1 / 3</span></footer>
+</section>
+<section class="page" id="contents">
+ <header><span class="brand">AB COLLECTIONS</span><span>Publishing proof / v0.1</span></header>
+ <main class="content">
+  <p class="kicker">Navigation and system context</p><h2>Contents and architecture</h2>
+  <ol class="toc">
+   <li><span class="num">01</span><a class="label" href="#cover">Project and document control</a><span>1</span></li>
+   <li><span class="num">02</span><a class="label" href="#contents">Contents and architecture</a><span>2</span></li>
+   <li><span class="num">03</span><a class="label" href="#reference">Sample technical reference</a><span>3</span></li>
+  </ol>
+  <h3>System context</h3>
+  <p>The browser uses Firebase for public and owner-scoped data. Trusted APIs validate identity and business rules before privileged database or provider operations.</p>
+  <svg class="diagram" viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="diagram-title diagram-description">
+   <title id="diagram-title">AB Collections system context</title><desc id="diagram-description">React browser accesses Firebase services and Vercel trusted APIs. Vercel accesses Firestore using Admin SDK and Razorpay. The browser uploads media directly to Cloudinary after obtaining an admin signature.</desc>
+   <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#667990"/></marker></defs>
+   <rect x="195" y="125" width="440" height="200" rx="10" fill="#f4f6f9" stroke="#c9d2dd" stroke-dasharray="5 4"/>
+   <text x="210" y="145" font-size="10" fill="#526174">PRIVILEGED SERVER OPERATIONS</text>
+   <g fill="none" stroke="#667990" stroke-width="1.7" marker-end="url(#arrow)">
+    <path d="M162 55H245"/><path d="M85 95V188H217"/><path d="M382 188H455"/><path d="M382 220H420V285H455"/><path d="M162 62H198V110H530V80"/>
+   </g>
+   <text x="181" y="44" font-size="10" fill="#526174">SDK</text><text x="98" y="177" font-size="10" fill="#526174">ID token / HTTPS</text><text x="391" y="176" font-size="10" fill="#526174">Admin SDK</text><text x="430" y="246" font-size="10" fill="#526174">Provider API</text><text x="252" y="102" font-size="10" fill="#526174">Direct media upload after signed authorization</text>
+   <g fill="#fff" stroke="#b69755" stroke-width="1.3">
+    <rect x="10" y="20" width="152" height="75" rx="7"/><rect x="245" y="20" width="156" height="60" rx="7"/><rect x="455" y="20" width="175" height="60" rx="7"/><rect x="455" y="160" width="175" height="60" rx="7"/><rect x="455" y="255" width="175" height="60" rx="7"/>
+   </g>
+   <rect x="217" y="160" width="165" height="80" rx="7" fill="#102847"/>
+   <g text-anchor="middle" fill="#102847" font-size="14" font-weight="bold">
+    <text x="86" y="48">React browser</text><text x="323" y="44">Firebase services</text><text x="542" y="44">Cloudinary</text><text x="542" y="184">Firestore</text><text x="542" y="279">Razorpay</text>
+   </g>
+   <g text-anchor="middle" fill="#526174" font-size="11"><text x="86" y="68">Storefront and admin UI</text><text x="323" y="63">Auth and client data rules</text><text x="542" y="63">Signed image uploads</text><text x="542" y="203">Trusted domain records</text><text x="542" y="298">Payment and refund APIs</text></g>
+   <text x="299" y="187" fill="#fff" font-size="14" font-weight="bold" text-anchor="middle">Vercel trusted APIs</text><text x="299" y="207" fill="#dce6f2" font-size="11" text-anchor="middle">Authorization / validation</text><text x="299" y="223" fill="#dce6f2" font-size="11" text-anchor="middle">Financial state and signing</text>
+  </svg>
+  <p class="caption">Simplified source-derived context. Webhooks, scheduler recovery and detailed state transitions belong in the final technical volume. This diagram does not certify deployed connections.</p>
+  <div class="notice"><strong>Planned handover set</strong><br>Technical Architecture and Reference; Developer Setup and Operations Guide; Admin User Guide; Service Access and Ownership Checklist.</div>
+ </main>
+ <footer><span>Source baseline 7a8109d / Local evidence</span><span>2 / 3</span></footer>
+</section>
+<section class="page" id="reference">
+ <header><span class="brand">AB COLLECTIONS</span><span>Publishing proof / v0.1</span></header>
+ <main class="content">
+  <p class="kicker">Reference layout sample</p><h2>Trusted operations</h2>
+  <span class="scope">Source-derived examples / Production state unverified</span>
+  <p>Each reference entry names the interface, its access boundary and its observable responsibilities. The final reference will add complete request schemas, response contracts and error codes.</p>
+  <table aria-label="Sample technical API reference">
+   <colgroup><col style="width:35%"><col style="width:22%"><col style="width:43%"></colgroup>
+   <thead><tr><th>Interface</th><th>Access</th><th>Responsibility</th></tr></thead>
+   <tbody>
+    <tr><td><strong>Create checkout</strong><br><code>POST /api/payments/create-order</code></td><td>Authenticated customer</td><td>Validate current pricing and stock, reserve inventory and create or recover an idempotent checkout.</td></tr>
+    <tr><td><strong>Payment webhook</strong><br><code>POST /api/payments/webhook</code></td><td>Provider raw-body signature</td><td>Verify delivery, deduplicate events and synchronize trusted provider evidence.</td></tr>
+    <tr><td><strong>Reconciliation</strong><br><code>GET /api/payments/reconcile</code></td><td>Scheduler bearer secret</td><td>Process due attempts and recover state. This GET endpoint has side effects and is not a harmless probe.</td></tr>
+    <tr><td><strong>Refund settings</strong><br><code>POST /api/admin/refund-settings</code></td><td>Trusted admin claim</td><td>Inspect or change revision-controlled admin enablement with audit history. Code permission alone is insufficient.</td></tr>
+    <tr><td><strong>Upload signing</strong><br><code>POST /api/cloudinary/sign</code></td><td>Trusted admin claim</td><td>Validate an allowed media target and return a short-lived signature for a direct browser upload.</td></tr>
+   </tbody>
+  </table>
+  <h3>Verification principle</h3>
+  <p>A browser callback, route change or successful HTTP response is not proof of captured payment. Final workflow descriptions must follow server-validated provider evidence and explicit review states.</p>
+  <p class="small">Source references: <code>api/payments/</code>, <code>server/payments/service.ts</code>, <code>server/orders/refundSettings.ts</code> and <code>api/cloudinary/sign.ts</code>.</p>
+  <p class="small">Link proof: <a href="https://github.com/boutiquemiyapur/boutique">repository location</a> (ownership not verified). <a href="#contents">Return to contents</a>.</p>
+ </main>
+ <footer><span>Review sample / Synthetic reference content</span><span>3 / 3</span></footer>
+</section>
+</body></html>

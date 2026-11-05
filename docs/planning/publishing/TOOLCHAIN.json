@@ -1,0 +1,28 @@
+{
+  "browser_bundles": [
+    {
+      "file": "mermaid-10.9.3.min.js",
+      "url": "https://cdn.jsdelivr.net/npm/mermaid@10.9.3/dist/mermaid.min.js",
+      "sha256": "5a8ec91820bd55afef049068489369910e5d6ce70c8103952f27e29d3e76e8bc",
+      "bytes": 3336760
+    },
+    {
+      "file": "marked-12.0.2.min.js",
+      "url": "https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js",
+      "sha256": "15fabce5b65898b32b03f5ed25e9f891a729ad4c0d6d877110a7744aa847a894",
+      "bytes": 35479
+    }
+  ],
+  "pypdf": {
+    "version": "6.1.1",
+    "filename": "pypdf-6.1.1-py3-none-any.whl",
+    "sha256": "7781f99493208a37a7d4275601d883e19af24e62a525c25844d22157c2e4cde7"
+  },
+  "existing_tools": {
+    "Python": "3.14",
+    "Playwright": "1.61.0",
+    "PDFium_package": "pypdfium2 5.14.0",
+    "Chrome_path": "C:/Program Files/Google/Chrome/Application/chrome.exe"
+  },
+  "app_dependencies_changed": false
+}

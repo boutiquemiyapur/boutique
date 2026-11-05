@@ -1,0 +1,36 @@
+%% AB Collection by Aadya | v1.0 review draft | 2026-11-04 | 7a8109d
+%% Local source behavior, not verified Production deployment.
+%% Source: src/App.tsx
+%% Source: server/payments/http.ts
+%% Source: server/payments/provider.ts
+%% Source: api/payments/reconcile.ts
+%% Source: src/services/mediaUploadService.ts
+flowchart LR
+  subgraph Browser["Untrusted browser"]
+    UI["React storefront and admin UI"]
+    LOCAL["Selections and retained intent IDs"]
+    LOCAL --> UI
+  end
+  AUTH["Firebase Authentication"]
+  RULES["Firestore client rules"]
+  DB[("Firestore documents")]
+  subgraph Trusted["Trusted Vercel Node boundary"]
+    API["Method and body validation"]
+    TOKEN["Token and owner or admin checks"]
+    SERVICE["Payment order and campaign services"]
+    API --> TOKEN --> SERVICE
+  end
+  RZP["Razorpay provider APIs"]
+  CLOUD["Cloudinary"]
+  SCHED["External scheduler - owner verification pending"]
+  UI -->|"Sign in and refreshed ID token"| AUTH
+  UI -->|"Allowed client SDK operations"| RULES
+  RULES --> DB
+  UI -->|"HTTPS and ID token"| API
+  TOKEN -->|"Verify revoked tokens"| AUTH
+  SERVICE -->|"Admin SDK bypasses client rules"| DB
+  SERVICE -->|"Order and refund transport; evidence reads"| RZP
+  RZP -->|"Signed raw webhook"| API
+  SCHED -->|"Bearer secret; reconciliation GET"| API
+  SERVICE -->|"Return short-lived media signature"| UI
+  UI -->|"Direct signed upload"| CLOUD

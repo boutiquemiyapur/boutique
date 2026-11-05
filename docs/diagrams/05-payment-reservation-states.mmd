@@ -1,0 +1,40 @@
+%% AB Collection by Aadya | v1.0 review draft | 2026-11-04 | 7a8109d
+%% Local source behavior, not verified Production deployment.
+%% Source: server/payments/service.ts
+%% Source: server/orders/cancellation.ts
+%% Source: src/types/index.ts
+stateDiagram-v2
+  state "Payment state" as Payment {
+    [*] --> CREATED
+    CREATED --> PAYMENT_PENDING: Provider order attached
+    PAYMENT_PENDING --> AUTHORIZED: Provider authorization observed
+    PAYMENT_PENDING --> FAILED: Failed evidence without stronger state
+    PAYMENT_PENDING --> PAID: Valid captured evidence
+    AUTHORIZED --> PAID: Capture observed from provider
+    FAILED --> PAID: Later valid capture evidence
+    PAYMENT_PENDING --> EXPIRED: Eligible unpaid reservation released
+    AUTHORIZED --> EXPIRED: Eligible expiry after evidence reconciliation
+    EXPIRED --> PAID: Late capture sets review required
+    PAID --> REFUND_PENDING: Pending refund evidence
+    PAID --> PARTIALLY_REFUNDED: Processed partial refund
+    PAID --> REFUNDED: Processed full refund
+    REFUND_PENDING --> PARTIALLY_REFUNDED: Processed partial evidence
+    REFUND_PENDING --> REFUNDED: Processed full evidence
+    PARTIALLY_REFUNDED --> REFUNDED: Further processed evidence
+  }
+  state "Reservation state" as Reservation {
+    [*] --> RESERVED: Stock already deducted
+    RESERVED --> CONSUMED: Captured evidence
+    RESERVED --> RELEASED: Eligible unpaid expiry or cancellation
+    CONSUMED --> RESTORED: Approved eligible cancellation
+    RELEASED --> RESERVED: Revalidated retry renewal
+  }
+  note right of Payment
+    Simplified evidence transitions.
+    Monetary truth and fulfilment review are separate.
+    No capture request is issued by this code.
+  end note
+  note right of Reservation
+    Restoration validates product and variant identity.
+    Late capture after release or restore needs review.
+  end note

@@ -1,0 +1,23 @@
+%% AB Collection by Aadya | v1.0 review draft | 2026-11-04 | 7a8109d
+%% Local source behavior, not verified Production deployment.
+%% Source: src/services/mediaUploadService.ts
+%% Source: api/cloudinary/sign.ts
+%% Source: src/services/cmsRepository.ts
+sequenceDiagram
+  participant A as Admin browser
+  participant F as Firebase Auth
+  participant V as Cloudinary signer
+  participant D as Firestore
+  participant C as Cloudinary
+  A->>A: Check JPEG PNG WebP and 8 MB maximum
+  A->>F: Get ID token
+  A->>V: POST folder and recordId with bearer token
+  V->>F: Verify revoked token and admin claim
+  V->>V: Validate allowlisted folder and record ID
+  V->>D: Rate-limit bucket transaction
+  V-->>A: Timestamp folder public ID and signed parameters
+  A->>C: Direct multipart signed upload with progress
+  C-->>A: Secure URL public ID and metadata
+  A->>D: Save catalog or CMS reference under admin rules
+  D-->>A: Persistence result
+  Note over A,C: Upload success is not record-save success. Reference deletion is not asset deletion.

@@ -1,0 +1,422 @@
+{
+  "version": "1.3",
+  "date": "2026-11-05",
+  "scope_statement": "Not included in the current project scope. The client has not requested or agreed to a backup and recovery service. This can be considered separately if required in the future.",
+  "pdf": {
+    "key": "SERVICE-OWNERSHIP-HANDOVER",
+    "filename": "AB Collections \u2014 Service Access & Ownership Handover.pdf",
+    "pages": 23,
+    "bytes": 531341,
+    "sha256": "4a6f5ce9bd1740413ef0860780798f9a61c6c8fe0021b7888e908095edaacb5c",
+    "internal_links": 17,
+    "uri_links": [
+      "https://github.com/boutiquemiyapur/boutique",
+      "AB%20Collections%20%E2%80%94%20Admin%20User%20Guide.pdf",
+      "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf",
+      "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf",
+      "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf",
+      "../../planning/publishing/OWNER-VERIFICATION-CHECKLIST.md#owner-confirmed-facts",
+      "../../planning/publishing/OWNER-VERIFICATION-CHECKLIST.md#owner-confirmed-facts",
+      "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf#page=4",
+      "../../../vercel.json",
+      "../../../api",
+      "../../../src/firebase/config.ts",
+      "../../../server/payments/environment.ts",
+      "../../../server/payments/environment.ts",
+      "../../../server/payments/provider.ts",
+      "../../../server/payments/service.ts",
+      "../../../server/payments/service.ts",
+      "../../../src/services/mediaUploadService.ts",
+      "../../../api/cloudinary/sign.ts",
+      "../../../api/payments/reconcile.ts",
+      "../../../vercel.json",
+      "../../../package.json",
+      "../../../.gitignore",
+      "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf#page=6",
+      "../../../vercel.json",
+      "../../../scripts/check-vercel-function-budget.mjs",
+      "../../../vite.config.ts",
+      "../../../api/payments/reconcile.ts",
+      "../../../src/firebase/auth.ts",
+      "../../../server/payments/http.ts",
+      "../../../firestore.rules",
+      "../../../firestore.indexes.json",
+      "../../../firebase.json",
+      "../../../scripts/set-admin-claim.mjs",
+      "../../../api/orders/create.ts",
+      "../../../server/payments/provider.ts",
+      "../../../api/payments/webhook.ts",
+      "../../../server/orders/refundSettings.ts",
+      "../../../server/orders/cancellation.ts",
+      "../../../api/payments/reconcile.ts",
+      "../../../api/cloudinary/sign.ts",
+      "../../../src/services/mediaUploadService.ts",
+      "../../../src/services/cmsRepository.ts",
+      "../../../src/config/brand.tsx",
+      "../../../src/config/seo.ts",
+      "../../../index.html",
+      "../../../api/payments/reconcile.ts",
+      "../../../vercel.json",
+      "../../../src/components/admin/CustomerEnquiriesPanel.tsx",
+      "../../../src/utils/whatsapp.ts",
+      "../../../src/components/pages/ContactConciergePage.tsx",
+      "../../../src/firebase/auth.ts",
+      "../../../src/components/home/StorefrontHomePage.tsx",
+      "../../../index.html",
+      "../../../src/components/auth/AuthPage.tsx",
+      "../../../src/services/paymentClient.ts",
+      "../../../src/components/admin/AdminOrders.tsx",
+      "../../../package.json",
+      "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf#page=27",
+      "../../../server/payments/environment.ts",
+      "../../../vite.config.ts",
+      "../../../src/utils/orderReporting.ts",
+      "../../../server/payments/service.ts",
+      "../../../server/payments/service.ts",
+      "../../../firestore.indexes.json",
+      "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf#page=20",
+      "../../../src/components/admin/AdminRefundSettings.tsx",
+      "../../../server/payments/environment.ts",
+      "../../../server/orders/cancellation.ts",
+      "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf",
+      "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf",
+      "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf",
+      "AB%20Collections%20%E2%80%94%20Admin%20User%20Guide.pdf",
+      "../../planning/DOCUMENTATION-PLAN.md"
+    ],
+    "text_characters": 43631,
+    "source_blocks": 385,
+    "blocks_not_contiguous": 0,
+    "pending_source": 88,
+    "pending_pdf": 89,
+    "page_details": [
+      {
+        "page": 1,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 1435
+      },
+      {
+        "page": 2,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 706
+      },
+      {
+        "page": 3,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 675
+      },
+      {
+        "page": 4,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 1262
+      },
+      {
+        "page": 5,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 2092
+      },
+      {
+        "page": 6,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 2233
+      },
+      {
+        "page": 7,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 2625
+      },
+      {
+        "page": 8,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 1820
+      },
+      {
+        "page": 9,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 2081
+      },
+      {
+        "page": 10,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 2653
+      },
+      {
+        "page": 11,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 2436
+      },
+      {
+        "page": 12,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 1802
+      },
+      {
+        "page": 13,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 1990
+      },
+      {
+        "page": 14,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 1749
+      },
+      {
+        "page": 15,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 2473
+      },
+      {
+        "page": 16,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 2690
+      },
+      {
+        "page": 17,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 607
+      },
+      {
+        "page": 18,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 2473
+      },
+      {
+        "page": 19,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 2528
+      },
+      {
+        "page": 20,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 2200
+      },
+      {
+        "page": 21,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 2334
+      },
+      {
+        "page": 22,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 1180
+      },
+      {
+        "page": 23,
+        "size_points": [
+          594.9599609375,
+          841.9199829101562
+        ],
+        "text_characters": 1565
+      }
+    ],
+    "version": "1.3",
+    "path": "docs/releases/final/AB Collections \u2014 Service Access & Ownership Handover.pdf",
+    "rendered_pages": [
+      {
+        "page": 1,
+        "sha256": "e83eb7abc5268d0346eb6025a77d2bffa4abe36d3f26c32e019d7ca2ad954723"
+      },
+      {
+        "page": 2,
+        "sha256": "e36a6d488182b25082706319e81d4c78fe20434a238a9310aebc9c67b5e77da9"
+      },
+      {
+        "page": 3,
+        "sha256": "569b843d99a95b57ee9e0393012f5be44f870ba1dbfa39af8e1f4740f10deef9"
+      },
+      {
+        "page": 4,
+        "sha256": "9037eaab88988ecb09e71f7b0718726b93f56fdbed1d9b0a8c2cfcdcd78700ef"
+      },
+      {
+        "page": 5,
+        "sha256": "fe3ff9b7653ab1932e8c3cf8a5d8919c979c3d62af1411bdd39f0fa463203acf"
+      },
+      {
+        "page": 6,
+        "sha256": "fa890fbf2f79c4e30923ed76c2bdb9f55d97a931f4f8c86969ac457852b1b4a1"
+      },
+      {
+        "page": 7,
+        "sha256": "d512e260b8a26b3a4b3fd2b66a405610e5e34f3ba5d732970ba7f3008a4529d4"
+      },
+      {
+        "page": 8,
+        "sha256": "c8c1a688c3f1ec258bf62e61d30ac6682f6139f60e46d6c43cd5fe4fe1bde563"
+      },
+      {
+        "page": 9,
+        "sha256": "62967c1e85150db54d465cc7364923b5ab9aed458defa1da2bb5e8aefcb8242f"
+      },
+      {
+        "page": 10,
+        "sha256": "10dee50308cbd3fe40258a5a7ab6b80a00fadfc6d92e8fe6e17918a4cf9652ca"
+      },
+      {
+        "page": 11,
+        "sha256": "343a7093b206f65595a7f7303c10c4cb73fc7a34fdd38978f425db2dabcf55b1"
+      },
+      {
+        "page": 12,
+        "sha256": "56117accabc48d27c43e90b1c951e34b33802c2239b9a36633ec5dcbe4645829"
+      },
+      {
+        "page": 13,
+        "sha256": "ba687a16b8a589e9f5b9c69ad316aa007750785eae4dd73ee5e9fcefe1393269"
+      },
+      {
+        "page": 14,
+        "sha256": "e86eff8aedea959d54cec61806690152b1a592ca87aa479b1276db4d9911c92d"
+      },
+      {
+        "page": 15,
+        "sha256": "ac37906f1b1bf691b2edb81e482d162487d86f8e84769f0c0c4ff5882fecdbba"
+      },
+      {
+        "page": 16,
+        "sha256": "26c78731dd1d626dd772f93afd4d1c3d7fa3a5e6f674d88f839867d17e1b511b"
+      },
+      {
+        "page": 17,
+        "sha256": "598613bf442e7f424385842e7b0d0dc5947dfb2ea3fef8e7f9812b15834a828f"
+      },
+      {
+        "page": 18,
+        "sha256": "ca4b0928b0f05caacde4f261ecbe349764a9d43b5e304b3e7fcf2ec9511280ee"
+      },
+      {
+        "page": 19,
+        "sha256": "8cd32dc644f258f6e27c4dc876089b1ddfa59261e69ca605ca0543ea6a46c74d"
+      },
+      {
+        "page": 20,
+        "sha256": "3aac104012636c09cca131335beb3dce8c36727b2e033119332c2236737979fa"
+      },
+      {
+        "page": 21,
+        "sha256": "a6b8103a7438dd0da8044a77717999508bb0d21a85791340099987e98d215bbb"
+      },
+      {
+        "page": 22,
+        "sha256": "7b30cef4767ee9edc6b910b3a09158c776040767c133e4c248fc1840ec923b60"
+      },
+      {
+        "page": 23,
+        "sha256": "ac7d8dfa8aaee13d55d7cf012b0d696c69fe55a5a5da6dc85050111c83a45257"
+      }
+    ]
+  },
+  "source_hashes": {
+    "docs/source/SERVICE-OWNERSHIP-HANDOVER.md": "8c6e84736f1e60a3e1743dc3c9f65c7d3deb3ee2ae28fb26b82aa759d5376a17",
+    "docs/releases/final/README.md": "0e7571a099e392553fa764f83cda4b7a9e48676c1355d4cf630e7e8bf070ce84",
+    "docs/releases/final/RELEASE-MANIFEST.json": "f19220a2c645e4cca4e7f470186ea5efc77f4a72ad29af1ef77afbe7ca20fe7b",
+    "docs/releases/final/QA-REPORT.md": "40f4be8f9c59c5256cd6a7211435925ca630e4ccbb7bc412fc36b48afb50f8ac",
+    "docs/planning/publishing/OWNER-VERIFICATION-CHECKLIST.md": "03371a9b3d478f2ef6d8612819de26180dbe1a0a10d91e0a3b6f420e5a390e64"
+  },
+  "visual_review": {
+    "pages_reviewed": 142,
+    "current_pages_reviewed": 23,
+    "method": "All 23 Ownership v1.3 pages visually inspected; 119 unchanged companion pages retain prior reviews.",
+    "observed_clipping_or_overlap": false
+  },
+  "preservation": {
+    "changed_existing_docs": [
+      "docs/source/SERVICE-OWNERSHIP-HANDOVER.md",
+      "docs/releases/final/AB Collections \u2014 Service Access & Ownership Handover.pdf",
+      "docs/releases/final/QA-REPORT.md",
+      "docs/releases/final/README.md",
+      "docs/releases/final/RELEASE-MANIFEST.json",
+      "docs/planning/publishing/OWNER-VERIFICATION-CHECKLIST.md"
+    ],
+    "other_three_pdfs_unchanged": true,
+    "application_diff_unchanged": true,
+    "index_unchanged": true
+  },
+  "source_complete": true,
+  "credential_pattern_screening": "pass",
+  "links": "17 internal and 72 URI annotation targets checked; HTTP availability not repeated",
+  "limitations": [
+    "Owner statements are not hosted verification.",
+    "Admin older scope wording preserved as requested; current Ownership and README supersede it.",
+    "Local links may be restricted by PDF viewer; no PDF/A or PDF/UA certification."
+  ],
+  "final_validation": {
+    "markdown_local_links_checked": 309,
+    "secret_screening": "pass",
+    "all_question_ids_retained": 151,
+    "status_counts": {
+      "CONFIRMED": 7,
+      "ACTION REQUIRED": 100,
+      "PARTIALLY CONFIRMED": 35,
+      "OUT OF SCOPE": 9
+    },
+    "pdf_metadata_and_pages": "pass",
+    "network_requests": 0
+  }
+}

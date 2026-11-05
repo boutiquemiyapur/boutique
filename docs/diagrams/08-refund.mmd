@@ -1,0 +1,37 @@
+%% AB Collection by Aadya | v1.0 review draft | 2026-11-04 | 7a8109d
+%% Local source behavior, not verified Production deployment.
+%% Source: server/orders/cancellation.ts
+%% Source: server/orders/refundSettings.ts
+%% Source: server/payments/provider.ts
+sequenceDiagram
+  participant C as Customer
+  participant A as Authorized admin
+  participant V as Cancellation and refund API
+  participant D as Firestore
+  participant R as Razorpay
+  C->>V: Request cancellation with own ID token
+  V->>D: Validate owner stage and full timeline. Durable request
+  A->>V: Quote and approve or reject
+  V->>R: Inspect current captured and refund evidence when applicable
+  V->>D: Revalidate decision and restore eligible inventory transactionally
+  Note over V,D: Approval cancels order but never initiates money movement
+  A->>V: reviewRefund
+  V->>D: Read code plus persisted settings revision
+  V->>R: Synchronize existing refunds and current remaining balance
+  alt Eligible and both gates enabled
+    V->>D: Save admin-bound five-minute review
+    V-->>A: Review ID amount and expiry
+    A->>V: executeRefund with reviewId and confirmed true
+    V->>D: Revalidate quote settings approval age. Consume review and audit
+    V->>D: Recheck policy immediately before transport
+    V->>R: Stable idempotency key and immutable amount
+    alt Provider outcome known
+      R-->>V: Matching refund evidence
+      V->>D: PENDING PROCESSED or FAILED and payment sync
+    else Transport uncertain
+      V->>D: UNKNOWN for observation
+    end
+  else Disabled stale ambiguous or invalid
+    V-->>A: Cannot execute or manual review required
+  end
+  Note over V,R: Recovery observes existing refunds only. Another send needs a fresh eligible review.

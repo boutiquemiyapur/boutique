@@ -1,0 +1,24 @@
+%% AB Collection by Aadya | v1.0 review draft | 2026-11-04 | 7a8109d
+%% Local source behavior, not verified Production deployment.
+%% Source: src/context/StoreContext.tsx
+%% Source: src/App.tsx
+%% Source: src/hooks/useCampaignCatalog.ts
+%% Source: src/services/cmsRepository.ts
+flowchart TD
+  BOOT["main.tsx mounts App"] --> STORE["StoreProvider"]
+  ROUTER["History API parser and latest category ref"] --> VIEW["activeView and guarded App composition"]
+  STORE --> ROUTER
+  AUTH["Firebase auth subscription"] -->|"UID and refreshed claim"| STORE
+  CAT["commerceRepository catalog snapshot"] --> CAM["useCampaignCatalog price overlay and expiry"]
+  CAM --> STORE
+  CMS["cmsRepository public CMS and category/settings listeners"] --> STORE
+  PRIVATE["Owner profile orders cart and wishlist listeners"] --> STORE
+  STORE --> VIEW
+  VIEW --> PUBLIC["Homepage shop product sale and public pages"]
+  VIEW --> ACCOUNT["Account cart wishlist and checkout"]
+  VIEW --> ADMIN["Admin claim guarded panel"]
+  ACCOUNT --> CLIENT["Typed API clients"]
+  ADMIN --> CLIENT
+  CLIENT --> SERVER["Trusted APIs"]
+  STORE -->|"Account switch clears old private state"| PRIVATE
+  STORE -->|"Shared product/category/payment utilities"| PUBLIC

@@ -1,0 +1,39 @@
+%% AB Collection by Aadya | v1.0 review draft | 2026-11-04 | 7a8109d
+%% Local source behavior, not verified Production deployment.
+%% Source: src/services/paymentClient.ts
+%% Source: server/payments/service.ts
+%% Source: server/payments/checkout.ts
+%% Source: server/payments/provider.ts
+sequenceDiagram
+  participant B as Browser checkout
+  participant V as Payment API and service
+  participant D as Firestore
+  participant R as Razorpay
+  B->>B: Canonical business request and stable intent
+  B->>V: POST create-order with ID token
+  V->>V: Validate identity environment and body
+  V->>D: Transaction reads intent catalog campaigns settings coupon
+  alt New intent
+    V->>D: Deduct stock and write RESERVED ledger order attempt and cart snapshot
+  else Existing intent
+    V->>V: Require same customer and fingerprint
+  end
+  V->>R: Create provider order or recover bounded receipt mapping
+  Note over V,R: Provider receipt alone is not idempotency
+  R-->>V: Provider order evidence
+  V->>D: Validate mapping and attach provider order
+  V-->>B: Order and Checkout parameters
+  B->>R: Open hosted Checkout
+  alt Success callback
+    R-->>B: Callback IDs and signature
+    B->>V: POST verify
+    V->>V: Verify owner signature and order mapping
+    V->>R: Fetch payment and refund evidence
+    R-->>V: Amount currency identity and capture state
+    V->>D: Apply trusted evidence and consume eligible reservation
+    V->>D: Separate eligible cart cleanup transaction
+    V-->>B: Trusted order outcome
+  else Dismissed or timed out
+    B->>B: Preserve attempt and show pending or dismissed outcome
+  end
+  Note over B,R: Authorized is not captured. This source has no capture API operation

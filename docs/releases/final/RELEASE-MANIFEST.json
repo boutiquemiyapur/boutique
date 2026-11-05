@@ -1,0 +1,3596 @@
+{
+  "edition": "Technical 1.1; Developer 1.1; Admin 1.3; Ownership 1.3",
+  "date": "2026-11-05",
+  "timezone": "Asia/Calcutta",
+  "application_source_commit": "7a8109d87088707539eb3c2ba3bff48bfbe985b9",
+  "production_verified": false,
+  "total_pages": 142,
+  "pdfs": [
+    {
+      "key": "TECHNICAL-ARCHITECTURE",
+      "filename": "AB Collections \u2014 Technical Architecture & Reference.pdf",
+      "pages": 44,
+      "bytes": 988647,
+      "sha256": "aeb0f86ad057c82b8ebf97b2281f267e53765a887ff2fb22d0b0e3507d6894e6",
+      "internal_links": 49,
+      "uri_links": [
+        "https://github.com/boutiquemiyapur/boutique",
+        "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf",
+        "../../../api/orders/create.ts",
+        "../../../src/types/index.ts",
+        "../../../server/orders/fulfil.ts",
+        "../../../TECHNICAL_OVERVIEW.md",
+        "../../../PAYMENT_CART_CLEANUP_PROPOSAL.md",
+        "../../../server/payments/service.ts",
+        "../../../server/payments/provider.ts",
+        "../../../server/payments/service.ts",
+        "../../../src/context/StoreContext.tsx",
+        "../../../src/services/paymentClient.ts",
+        "../../../src/firebase/auth.ts",
+        "../../../server/payments/http.ts",
+        "../../../firestore.rules",
+        "../../../src/services",
+        "../../../server/payments/http.ts",
+        "../../../server/payments/validation.ts",
+        "../../../server/payments/provider.ts",
+        "../../../server/payments/service.ts",
+        "../../../server/payments/refundEvidence.ts",
+        "../../../api/payments/webhook.ts",
+        "../../../api/cloudinary/sign.ts",
+        "../../../src/services/mediaUploadService.ts",
+        "../../../api/payments/reconcile.ts",
+        "../../../src/main.tsx",
+        "../../../src/App.tsx",
+        "../../../src/context/StoreContext.tsx",
+        "../../../src/components",
+        "../../../src/services",
+        "../../../src/hooks",
+        "../../../src/utils",
+        "../../../src/types",
+        "../../../src/config",
+        "../../../api",
+        "../../../server/payments",
+        "../../../server/orders",
+        "../../../server/sales",
+        "../../../scripts",
+        "../../../vercel.json",
+        "../../../firebase.json",
+        "../../../package.json",
+        "../../../package-lock.json",
+        "../../../src/App.tsx",
+        "../../../src/context/StoreContext.tsx",
+        "../../../src/services/commerceRepository.ts",
+        "../../../src/hooks/useCampaignCatalog.ts",
+        "../../../src/services/cmsRepository.ts",
+        "../../../src/context/StoreContext.tsx",
+        "../../../src/services/commerceRepository.ts",
+        "../../../src/utils/shoppingState.ts",
+        "../../../src/utils/productData.ts",
+        "../../../src/components/common/ProductImage.tsx",
+        "../../../src/utils/productPricing.ts",
+        "../../../src/utils/checkoutTotals.ts",
+        "../../../server/payments/checkout.ts",
+        "../../../server/payments/checkout.ts",
+        "../../../src/utils/paymentState.ts",
+        "../../../src/components/home/StorefrontHomePage.tsx",
+        "../../../src/data/mockProducts.ts",
+        "../../../src/context/StoreContext.tsx",
+        "../../../src/App.tsx",
+        "../../../src/components/layout/Header.tsx",
+        "../../../src/components/home/StorefrontHomePage.tsx",
+        "../../../src/components/shop/ProductListingPage.tsx",
+        "../../../src/components/sales/SaleCampaignPage.tsx",
+        "../../../src/components/product/ProductDetailPage.tsx",
+        "../../../src/components/cart/CartPage.tsx",
+        "../../../src/components/common/WishlistPage.tsx",
+        "../../../src/components/checkout/CheckoutPage.tsx",
+        "../../../src/components/account/CustomerAccountPage.tsx",
+        "../../../src/components/tracking/OrderTrackingPage.tsx",
+        "../../../src/components/checkout/OrderConfirmationPage.tsx",
+        "../../../src/components/auth/AuthPage.tsx",
+        "../../../src/components/admin/AdminPortalPage.tsx",
+        "../../../src/components/pages/AboutArtisansPage.tsx",
+        "../../../src/components/pages/ContactConciergePage.tsx",
+        "../../../src/components/pages/TailoringGuidePage.tsx",
+        "../../../src/components/pages/StaticPage.tsx",
+        "../../../src/components/home/HeroBanner.tsx",
+        "../../../src/components/home/ShopByCollection.tsx",
+        "../../../src/utils/homeCollections.ts",
+        "../../../src/components/home/FeaturedGrid.tsx",
+        "../../../src/components/shop/ProductListingPage.tsx",
+        "../../../src/context/StoreContext.tsx",
+        "../../../src/services/commerceRepository.ts",
+        "../../../src/utils/shoppingState.ts",
+        "../../../src/services/contactMessageRepository.ts",
+        "../../../src/components/common/SeoManager.tsx",
+        "../../../src/config/seo.ts",
+        "../../../src/firebase/auth.ts",
+        "../../../src/App.tsx",
+        "../../../server/payments/http.ts",
+        "../../../scripts/set-admin-claim.mjs",
+        "../../../firestore.rules",
+        "../../../src/types/index.ts",
+        "../../../src/services/commerceRepository.ts",
+        "../../../src/services/cmsRepository.ts",
+        "../../../server/payments/service.ts",
+        "../../../server/sales/campaigns.ts",
+        "../../../firestore.rules",
+        "../../../src/utils/productData.ts",
+        "../../../src/utils/productPricing.ts",
+        "../../../src/utils/inventoryData.ts",
+        "../../../src/utils/categoryData.ts",
+        "../../../src/services/cmsRepository.ts",
+        "../../../src/services/cmsRepository.ts",
+        "../../../src/components/admin/AdminPortalPage.tsx",
+        "../../../src/types/index.ts",
+        "../../../server/payments/checkout.ts",
+        "../../../firestore.rules",
+        "../../../src/types/index.ts",
+        "../../../server/payments/service.ts",
+        "../../../server/orders/cancellation.ts",
+        "../../../server/orders/refundSettings.ts",
+        "../../../server/sales/campaigns.ts",
+        "../../../src/utils/saleCampaigns.ts",
+        "../../../firestore.rules",
+        "../../../firestore.indexes.json",
+        "../../../firebase.json",
+        "../../../storage.rules",
+        "../../../server/payments/validation.ts",
+        "../../../server/payments/service.ts",
+        "../../../server/payments/checkout.ts",
+        "../../../server/payments/service.ts",
+        "../../../server/payments/provider.ts",
+        "../../../server/payments/service.ts",
+        "../../../server/payments/provider.ts",
+        "../../../src/utils/paymentState.ts",
+        "../../../server/payments/service.ts",
+        "../../../server/payments/refundEvidence.ts",
+        "../../../api/payments/webhook.ts",
+        "../../../server/payments/http.ts",
+        "../../../api/payments/reconcile.ts",
+        "../../../vercel.json",
+        "../../../server/payments/service.ts",
+        "../../../server/payments/cartCleanup.ts",
+        "../../../server/orders/fulfil.ts",
+        "../../../src/utils/cancellationPolicy.ts",
+        "../../../server/orders/cancellation.ts",
+        "../../../server/orders/refundSettings.ts",
+        "../../../server/orders/refundPolicy.ts",
+        "../../../server/orders/cancellation.ts",
+        "../../../server/payments/refundEvidence.ts",
+        "../../../scripts/manual-refund-provider.test.mjs",
+        "../../../server/payments/http.ts",
+        "../../../server/payments/validation.ts",
+        "../../../api/payments/create-order.ts",
+        "../../../server/payments/service.ts",
+        "../../../api/payments/verify.ts",
+        "../../../api/payments/status.ts",
+        "../../../api/payments/webhook.ts",
+        "../../../api/payments/reconcile.ts",
+        "../../../api/orders/create.ts",
+        "../../../api/orders/fulfil.ts",
+        "../../../server/orders/fulfil.ts",
+        "../../../api/orders/cancellation.ts",
+        "../../../api/admin/refund-settings.ts",
+        "../../../api/cloudinary/sign.ts",
+        "../../../api/sales.ts",
+        "../../../api/sales.ts",
+        "../../../server/sales/adminHandler.ts",
+        "../../../vercel.json",
+        "../../../api/sitemap.ts",
+        "../../../server/payments/validation.ts",
+        "../../../src/services/paymentClient.ts",
+        "../../../server/orders/refundSettings.ts",
+        "../../../src/services/refundManagementClient.ts",
+        "../../../server/sales/adminHandler.ts",
+        "../../../server/sales/campaigns.ts",
+        "../../../src/utils/saleCampaigns.ts",
+        "../../../api/cloudinary/sign.ts",
+        "../../../api/sitemap.ts",
+        "../../../src/components/admin/MediaUploader.tsx",
+        "../../../src/services/mediaUploadService.ts",
+        "../../../api/cloudinary/sign.ts",
+        "../../../src/services/cmsRepository.ts",
+        "../../../src/utils/homeCollections.ts",
+        "../../../src/components/common/ProductImage.tsx",
+        "../../../storage.rules",
+        "../../../vite.config.ts",
+        "../../../vercel.json",
+        "../../../scripts/check-vercel-function-budget.mjs",
+        "../../../CLOUDINARY_SETUP.md",
+        "../../../.env.example",
+        "../../../server/payments/environment.ts",
+        "../../../src/firebase/config.ts",
+        "../../../api/cloudinary/sign.ts",
+        "../../../vite.config.ts",
+        "../../../scripts/set-admin-claim.mjs",
+        "../../../server/payments/environment.ts",
+        "../../../server/payments/http.ts",
+        "../../../server/payments/validation.ts",
+        "../../../server/payments/checkout.ts",
+        "../../../server/payments/service.ts",
+        "../../../server/orders/cancellation.ts",
+        "../../../api/cloudinary/sign.ts",
+        "../../../firestore.rules",
+        "../../../src/components/admin/AdminPortalPage.tsx",
+        "../../../src/services/cmsRepository.ts",
+        "../../../src/services/cmsRepository.ts",
+        "../../../src/components/home/StorefrontHomePage.tsx",
+        "../../../src/types/index.ts",
+        "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf#page=13",
+        "../../../server/payments/service.ts",
+        "../../../server/payments/checkout.ts",
+        "../../../scripts/payment-foundation.test.ts",
+        "../../../scripts/payment-security-audit.test.ts",
+        "../../../server/payments/environment.ts",
+        "../../../vite.config.ts",
+        "../../../scripts/payment-environment.test.ts",
+        "../../../api/payments/webhook.ts",
+        "../../../server/payments/http.ts",
+        "../../../scripts/payment-webhook.test.mjs",
+        "../../../server/orders/cancellation.ts",
+        "../../../server/orders/refundSettings.ts",
+        "../../../scripts/refund-management.test.ts",
+        "../../../scripts/manual-refund-provider.test.mjs",
+        "../../../src/services/paymentClient.ts",
+        "../../../src/utils/paymentState.ts",
+        "../../../scripts/payment-client.test.mjs",
+        "../../../scripts/payment-presentation.test.mjs",
+        "../../../src/utils/productData.ts",
+        "../../../src/services/cmsRepository.ts",
+        "../../../src/context/StoreContext.tsx",
+        "../../../scripts/admin-driven-catalog.test.mjs",
+        "../../../scripts/shopping-ux.test.mjs",
+        "../../../scripts/inventory-management.test.mjs",
+        "../../../api/sales.ts",
+        "../../../server/sales/campaigns.ts",
+        "../../../scripts/sale-campaigns.test.ts",
+        "../../../scripts/sale-campaigns-api.test.mjs",
+        "../../../src/utils/homeCollections.ts",
+        "../../../src/utils/productPricing.ts",
+        "../../../scripts/home-collections.test.ts",
+        "../../../scripts/product-pricing.test.ts",
+        "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf#page=24",
+        "../../planning/PHASE-1-EVIDENCE-AUDIT.md",
+        "../../diagrams/01-system-architecture.mmd",
+        "../../diagrams/02-frontend-data-flow.mmd",
+        "../../diagrams/03-authentication.mmd",
+        "../../diagrams/04-payment.mmd",
+        "../../diagrams/05-payment-reservation-states.mmd",
+        "../../diagrams/06-webhook-reconciliation.mmd",
+        "../../diagrams/07-database.mmd",
+        "../../diagrams/08-refund.mmd",
+        "../../diagrams/09-media-upload.mmd",
+        "../../diagrams/10-deployment.mmd",
+        "../../diagrams/11-environments.mmd",
+        "../../diagrams/12-troubleshooting.mmd"
+      ],
+      "text_characters": 76083,
+      "source_blocks": 743,
+      "blocks_not_contiguous": 0,
+      "pending_source": 13,
+      "pending_pdf": 14,
+      "page_details": [
+        {
+          "page": 1,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1097
+        },
+        {
+          "page": 2,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1099
+        },
+        {
+          "page": 3,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 505
+        },
+        {
+          "page": 4,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2846
+        },
+        {
+          "page": 5,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1836
+        },
+        {
+          "page": 6,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1886
+        },
+        {
+          "page": 7,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2629
+        },
+        {
+          "page": 8,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1663
+        },
+        {
+          "page": 9,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1908
+        },
+        {
+          "page": 10,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1538
+        },
+        {
+          "page": 11,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1922
+        },
+        {
+          "page": 12,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2771
+        },
+        {
+          "page": 13,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2375
+        },
+        {
+          "page": 14,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2057
+        },
+        {
+          "page": 15,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 3125
+        },
+        {
+          "page": 16,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2556
+        },
+        {
+          "page": 17,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 3380
+        },
+        {
+          "page": 18,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1653
+        },
+        {
+          "page": 19,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2163
+        },
+        {
+          "page": 20,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1661
+        },
+        {
+          "page": 21,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1810
+        },
+        {
+          "page": 22,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2273
+        },
+        {
+          "page": 23,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2250
+        },
+        {
+          "page": 24,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 810
+        },
+        {
+          "page": 25,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1522
+        },
+        {
+          "page": 26,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1747
+        },
+        {
+          "page": 27,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2181
+        },
+        {
+          "page": 28,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1881
+        },
+        {
+          "page": 29,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 819
+        },
+        {
+          "page": 30,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2356
+        },
+        {
+          "page": 31,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1819
+        },
+        {
+          "page": 32,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1317
+        },
+        {
+          "page": 33,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 1008
+        },
+        {
+          "page": 34,
+          "size_points": [
+            841.9199829101562,
+            1191.1199951171875
+          ],
+          "text_characters": 935
+        },
+        {
+          "page": 35,
+          "size_points": [
+            841.9199829101562,
+            1191.1199951171875
+          ],
+          "text_characters": 1079
+        },
+        {
+          "page": 36,
+          "size_points": [
+            841.9199829101562,
+            1191.1199951171875
+          ],
+          "text_characters": 1468
+        },
+        {
+          "page": 37,
+          "size_points": [
+            1684.0799560546875,
+            1191.1199951171875
+          ],
+          "text_characters": 1369
+        },
+        {
+          "page": 38,
+          "size_points": [
+            841.9199829101562,
+            1191.1199951171875
+          ],
+          "text_characters": 1379
+        },
+        {
+          "page": 39,
+          "size_points": [
+            1684.0799560546875,
+            1191.1199951171875
+          ],
+          "text_characters": 1457
+        },
+        {
+          "page": 40,
+          "size_points": [
+            841.9199829101562,
+            1191.1199951171875
+          ],
+          "text_characters": 1541
+        },
+        {
+          "page": 41,
+          "size_points": [
+            841.9199829101562,
+            1191.1199951171875
+          ],
+          "text_characters": 958
+        },
+        {
+          "page": 42,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 1121
+        },
+        {
+          "page": 43,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1074
+        },
+        {
+          "page": 44,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 1196
+        }
+      ],
+      "path": "docs/releases/final/AB Collections \u2014 Technical Architecture & Reference.pdf",
+      "rendered_pages": [
+        {
+          "page": 1,
+          "sha256": "ef1d9b76d6dde40a4683235f399639936708e313266ef26e949fccff2487f564"
+        },
+        {
+          "page": 2,
+          "sha256": "1346fffb6a5eb62f82da1a8dc1e1784ba567117e5bd3658f13d46837922fb2fc"
+        },
+        {
+          "page": 3,
+          "sha256": "5cc1d8e5394970386be45faa32f0f872506fc25fe1b25cd559c82eabcf714df5"
+        },
+        {
+          "page": 4,
+          "sha256": "291d7259213c09485f889c5cc32ea44b9b6ba3b3388baab6b839f9dddfc95723"
+        },
+        {
+          "page": 5,
+          "sha256": "b8ffb7c25b4125937b1a1fe2e4ad2d88468dafee5a366cc0a72d2096af43676e"
+        },
+        {
+          "page": 6,
+          "sha256": "1e616e37497fbc11c54df883cd016be95c306453696b758ba030bb66dbebbe4c"
+        },
+        {
+          "page": 7,
+          "sha256": "43ee6a40561b0a0bbce511e5ea4014b85480394260af7627cadcb52142dc18ce"
+        },
+        {
+          "page": 8,
+          "sha256": "dd6a8aaf38b53fbdc332f7739a3ea7bdda777d0b503f2a33a90c10312e45facb"
+        },
+        {
+          "page": 9,
+          "sha256": "3c519474fd71f2c0227e0b0236b477fe8550f8767512dd4b9e0dd57c81bc4506"
+        },
+        {
+          "page": 10,
+          "sha256": "45b7de316028650be148caf1d73735ab71d1253fb6e4663a1351d32be60d25af"
+        },
+        {
+          "page": 11,
+          "sha256": "cb22309ba9922339b4318e3c1152c955976d6ecfba652165308357afa39db11c"
+        },
+        {
+          "page": 12,
+          "sha256": "1bf235b07d8c41d79db47867205ac0066bc1b9d9ffab0768d8361e1f10fad5d0"
+        },
+        {
+          "page": 13,
+          "sha256": "7035d1a532e64fd7263747e437de4bf2bdc00a713b473c0df13d716c0028ffc7"
+        },
+        {
+          "page": 14,
+          "sha256": "639bcc5ffce837bea04cf4191aa674ddb0eac39c4afc992e388aa518fa94cf16"
+        },
+        {
+          "page": 15,
+          "sha256": "ac8f46552ac65b058bf237cc098bc247ad1e3542bc4a849806f1968ce3fc8a61"
+        },
+        {
+          "page": 16,
+          "sha256": "268ddadd84b27564d7b1fea4da50d2ddc3e10a75b584db4ec034aec5eaada3e4"
+        },
+        {
+          "page": 17,
+          "sha256": "f95afe7ded351fa8cd7b0170564866343224d0178cd5f4910df205508079e224"
+        },
+        {
+          "page": 18,
+          "sha256": "03738fa7ac150b830235bb301258adc08b2c185fb41587b09bd07e541cf70543"
+        },
+        {
+          "page": 19,
+          "sha256": "72b9b2ced84b4935ac8eda2a890c277e41313fa0ab6e672f0f9080b0a5270680"
+        },
+        {
+          "page": 20,
+          "sha256": "9b72cc4707bf928a3fedfa92263e82e8898ec027f81cc01240f9f9d71a155479"
+        },
+        {
+          "page": 21,
+          "sha256": "a87e0808a67daaa67a95de1c5eb59da134b771e2498787fd599def0eaf8b30c2"
+        },
+        {
+          "page": 22,
+          "sha256": "76336abb96990d3669d4e5de4ed6167b57a7e36df72fe2ffda22782389601131"
+        },
+        {
+          "page": 23,
+          "sha256": "cbccd01f820b7ec2dbca0d68764f8bf99b175e90e574e4b6cc4efe9d8a560557"
+        },
+        {
+          "page": 24,
+          "sha256": "1f5c9cc2bffc4bde06e94d6eda477d3c3f4dc63b8549e6585fd0920d317b675d"
+        },
+        {
+          "page": 25,
+          "sha256": "245389a12b7e300dab0c72bde78bc409f852587393920af49a9c7759deaf02fd"
+        },
+        {
+          "page": 26,
+          "sha256": "cdb760f4838aac77d8900f9ef7b1a900703fcc3e5eb86b933715c99d28948220"
+        },
+        {
+          "page": 27,
+          "sha256": "1fb45c3dadc3560d41bca940019a408d840d9354988f4f266b4a64305c81b882"
+        },
+        {
+          "page": 28,
+          "sha256": "00d2ef5f11a4ee4267ee7a889e658537ac5216fa506021fc4d6c8e00501a5023"
+        },
+        {
+          "page": 29,
+          "sha256": "9a9bf1a07c1feab4d4165f80828e4e0c5a33838e66b1f1cce2e6148efce8b676"
+        },
+        {
+          "page": 30,
+          "sha256": "f4f55434897680ca5651ea0651218319454db0425ab092c6177e9f3a6366caa7"
+        },
+        {
+          "page": 31,
+          "sha256": "adcaa833f902a3233285761ec83dfbf0ec14fe3b4ed57d08e21d1a7a86612e86"
+        },
+        {
+          "page": 32,
+          "sha256": "db1677317597e6a406d09c2853a185e90f30fbac5be0b6cea14063cffa4fcbab"
+        },
+        {
+          "page": 33,
+          "sha256": "57ccb0bc08467120165eabf79456fe4dac75b634114e9bb150fbfa190e058260"
+        },
+        {
+          "page": 34,
+          "sha256": "5b5b6c3d48f5df7575befbdfa781b64d93d03a4f232e4252303f5da9ed60dab7"
+        },
+        {
+          "page": 35,
+          "sha256": "2d87eabb85707ba9ac8835c1dbf81f7076d51ba6f55916b05b5459d6ee1ffae8"
+        },
+        {
+          "page": 36,
+          "sha256": "51bf06cea528c1711b02dfb715b946697dfaa75ddd2331a0fe887e6d3a2b1375"
+        },
+        {
+          "page": 37,
+          "sha256": "856d9b4e901483e341afb0bf2cae67fcba9efa1d7e8eb8b4de7128e5f90c7d0d"
+        },
+        {
+          "page": 38,
+          "sha256": "734c7acf8b4ec1d1ecc1bb2318ad0827a2336f88ac72675f0f42e890251496bf"
+        },
+        {
+          "page": 39,
+          "sha256": "88a0ec7b109542f3f9ec4462c5691ee0f23181f0e5f523e18db9d1f968581332"
+        },
+        {
+          "page": 40,
+          "sha256": "812d2123cf02327f605acab2f445f04e13fa5a8c6292f665d00c54d6dd6b6b67"
+        },
+        {
+          "page": 41,
+          "sha256": "e1eb4068ab226c1eb342dc81e39ed7c298472bc9e59a63e09ebf048c5cc4d8e6"
+        },
+        {
+          "page": 42,
+          "sha256": "388f9a250b0f3c4380c9f3700ba2b809707e3ef70896f7b15653e78b78fcce24"
+        },
+        {
+          "page": 43,
+          "sha256": "7837571e890224d2bbcfc4de5a0121adabb2f92a22d3ee619dcc7110318e0162"
+        },
+        {
+          "page": 44,
+          "sha256": "095cd18d55739a2e87788a4a26b3b3bfba85a0f7c3e6e49cf7a809072691cce9"
+        }
+      ]
+    },
+    {
+      "key": "DEVELOPER-OPERATIONS",
+      "filename": "AB Collections \u2014 Developer Setup & Operations.pdf",
+      "pages": 28,
+      "bytes": 552190,
+      "sha256": "f854e29105f7a10274f9dc03830e8720906ab73d8117163f961810fe5eb2a179",
+      "internal_links": 19,
+      "uri_links": [
+        "https://github.com/boutiquemiyapur/boutique",
+        "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf",
+        "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf#page=15",
+        "../../../package.json",
+        "../../../package-lock.json",
+        "../../../package.json",
+        "../../../vite.config.ts",
+        "../../../scripts/set-admin-claim.mjs",
+        "../../../server/payments/environment.ts",
+        "../../../.gitignore",
+        "../../../package.json",
+        "../../../package-lock.json",
+        "../../../package.json",
+        "../../../scripts/check-vercel-function-budget.mjs",
+        "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf#page=27",
+        "../../../server/payments/environment.ts",
+        "../../../.env.example",
+        "../../../server/payments/environment.ts",
+        "../../../.gitignore",
+        "../../../vite.config.ts",
+        "../../../src/firebase/config.ts",
+        "../../../server/payments/environment.ts",
+        "../../../api/cloudinary/sign.ts",
+        "../../../CLOUDINARY_SETUP.md",
+        "../../../server/payments/provider.ts",
+        "../../../package.json",
+        "../../../vite.config.ts",
+        "../../../server/payments/environment.ts",
+        "../../../package.json",
+        "../../../api",
+        "../../../vercel.json",
+        "../../../api/payments/status.ts",
+        "../../../api/payments/reconcile.ts",
+        "../../../src/components/admin/AdminPortalPage.tsx",
+        "../../../src/services/cmsRepository.ts",
+        "../../../package.json",
+        "../../../scripts",
+        "../../../package.json",
+        "../../../scripts/payment-fixture.ts",
+        "../../../scripts/home-collections-browser.test.mjs",
+        "../../../scripts/sale-campaigns-browser.test.mjs",
+        "../../../scripts/product-pricing-browser.test.mjs",
+        "../../../scripts/product-gallery-browser.test.mjs",
+        "../../../firebase.payments.test.json",
+        "../../../scripts/payment-emulator-runner.mjs",
+        "../../../scripts/payment-emulator-runner.mjs",
+        "../../../scripts/payment-rules.test.mjs",
+        "../../../src/types/index.ts",
+        "../../../src/utils/productData.ts",
+        "../../../src/utils/productPricing.ts",
+        "../../../src/components/admin/ProductEditor.tsx",
+        "../../../src/services/cmsRepository.ts",
+        "../../../server/payments/checkout.ts",
+        "../../../src/services/cmsRepository.ts",
+        "../../../src/utils/inventoryData.ts",
+        "../../../server/orders/inventory.ts",
+        "../../../src/utils/categoryData.ts",
+        "../../../src/context/StoreContext.tsx",
+        "../../../src/components/layout/Header.tsx",
+        "../../../src/components/shop/ProductListingPage.tsx",
+        "../../../src/components/home/ShopByCollection.tsx",
+        "../../../server/sales/campaigns.ts",
+        "../../../src/utils/saleCampaigns.ts",
+        "../../../api/sales.ts",
+        "../../../src/hooks/useCampaignCatalog.ts",
+        "../../../server/payments/checkout.ts",
+        "../../../src/services/mediaUploadService.ts",
+        "../../../api/cloudinary/sign.ts",
+        "../../../src/components/admin/MediaUploader.tsx",
+        "../../../src/services/cmsRepository.ts",
+        "../../../api/payments/reconcile.ts",
+        "../../../firebase.json",
+        "../../../firestore.indexes.json",
+        "../../../src/firebase/config.ts",
+        "../../../server/payments/environment.ts",
+        "../../../vite.config.ts",
+        "../../../server/payments/environment.ts",
+        "../../../firestore.rules",
+        "../../../firestore.indexes.json",
+        "../../../src/firebase/auth.ts",
+        "../../../server/payments/http.ts",
+        "../../../api/cloudinary/sign.ts",
+        "../../../CLOUDINARY_SETUP.md",
+        "../../../src/services/mediaUploadService.ts",
+        "../../../server/payments/validation.ts",
+        "../../../server/payments/http.ts",
+        "../../../server/payments/service.ts",
+        "../../../server/orders/fulfil.ts",
+        "../../../server/payments/service.ts",
+        "../../../api/payments/reconcile.ts",
+        "../../../src/utils/cancellationPolicy.ts",
+        "../../../server/orders/refundSettings.ts",
+        "../../../server/orders/cancellation.ts",
+        "../../../scripts/check-vercel-function-budget.mjs",
+        "../../../src/context/StoreContext.tsx",
+        "../../../server/payments/environment.ts",
+        "../../../server/orders/refundPolicy.ts",
+        "../../../server/orders/refundSettings.ts",
+        "../../../server/payments/provider.ts",
+        "../../../server/payments/service.ts",
+        "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf",
+        "AB%20Collections%20%E2%80%94%20Admin%20User%20Guide.pdf",
+        "AB%20Collections%20%E2%80%94%20Service%20Access%20%26%20Ownership%20Handover.pdf",
+        "../../diagrams/10-deployment.mmd",
+        "../../diagrams/11-environments.mmd",
+        "../../diagrams/12-troubleshooting.mmd"
+      ],
+      "text_characters": 50201,
+      "source_blocks": 430,
+      "blocks_not_contiguous": 0,
+      "pending_source": 16,
+      "pending_pdf": 17,
+      "page_details": [
+        {
+          "page": 1,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1083
+        },
+        {
+          "page": 2,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 683
+        },
+        {
+          "page": 3,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 486
+        },
+        {
+          "page": 4,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2362
+        },
+        {
+          "page": 5,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 827
+        },
+        {
+          "page": 6,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2139
+        },
+        {
+          "page": 7,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2745
+        },
+        {
+          "page": 8,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2396
+        },
+        {
+          "page": 9,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2544
+        },
+        {
+          "page": 10,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2160
+        },
+        {
+          "page": 11,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2336
+        },
+        {
+          "page": 12,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1661
+        },
+        {
+          "page": 13,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2526
+        },
+        {
+          "page": 14,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1602
+        },
+        {
+          "page": 15,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2926
+        },
+        {
+          "page": 16,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1404
+        },
+        {
+          "page": 17,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2634
+        },
+        {
+          "page": 18,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2436
+        },
+        {
+          "page": 19,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1684
+        },
+        {
+          "page": 20,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2922
+        },
+        {
+          "page": 21,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1103
+        },
+        {
+          "page": 22,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2189
+        },
+        {
+          "page": 23,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 942
+        },
+        {
+          "page": 24,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2228
+        },
+        {
+          "page": 25,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 783
+        },
+        {
+          "page": 26,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 1115
+        },
+        {
+          "page": 27,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1068
+        },
+        {
+          "page": 28,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 1190
+        }
+      ],
+      "path": "docs/releases/final/AB Collections \u2014 Developer Setup & Operations.pdf",
+      "rendered_pages": [
+        {
+          "page": 1,
+          "sha256": "eb0d8d0f07c85248c83dfe337a5f7ac92763b96dcaf4c726d1e4f937b9f9b8c7"
+        },
+        {
+          "page": 2,
+          "sha256": "12d714b8a8935c6b5c336ac1fef0d3179423f7e93423340e46258d5c47237a32"
+        },
+        {
+          "page": 3,
+          "sha256": "28df185c8577f3d8aa37e9080a9b06505c8ee6d28f7910ae0c103a8e5ac2fc9f"
+        },
+        {
+          "page": 4,
+          "sha256": "80c2d276662399aaa21470d8817f2309f4bdd8ef334ada014a9d2df6befaac7e"
+        },
+        {
+          "page": 5,
+          "sha256": "d3c98f3394d5933f11f9753410016a205a0648a23f6f9f4e0cf0e3c7ba6738f6"
+        },
+        {
+          "page": 6,
+          "sha256": "0b9edba1a3eb6888d122456582a47d18933c4107454df17bcb672e35c0cc84c9"
+        },
+        {
+          "page": 7,
+          "sha256": "795d3c3b05174370263bb38a84a981fd2b82187a506096f45dbf10af98731ee3"
+        },
+        {
+          "page": 8,
+          "sha256": "bb72c3f3565d3da5c12c60911455936b2d65aff910b4a5aeee519adf7d2710ae"
+        },
+        {
+          "page": 9,
+          "sha256": "8688edfbb22296244b61c7302fb8fbdfd375a0d233d666e7fc657c123a2d0458"
+        },
+        {
+          "page": 10,
+          "sha256": "2392b9f951eb6b7ec3195fe115cb63d16f29bcb257bba0c32bd039d274f5fcaf"
+        },
+        {
+          "page": 11,
+          "sha256": "daf4d5e5fc2aa4b7aa132f69739c8fcd2e56d910ef13c44aaaa8694726c14a11"
+        },
+        {
+          "page": 12,
+          "sha256": "d111db529af49d9c743dc51376d0269cb1d20bb8ac5dcf1287681f4f6413ea2b"
+        },
+        {
+          "page": 13,
+          "sha256": "2b119b87a0ac381e16efe5ef30822eec0235859cb3f9c61b707494698d463e63"
+        },
+        {
+          "page": 14,
+          "sha256": "c43d0209a2f651ff7f325c5c815bd51a10436a4e8e08e40af09df8aee0c2d9da"
+        },
+        {
+          "page": 15,
+          "sha256": "4b1d96afb2e1c8dce4aa31048fedd2e6c75652df97f325f51734d4ab2a08038c"
+        },
+        {
+          "page": 16,
+          "sha256": "c2dcf646abeaeeff770a9d675ab23e1a77cb28ba7b9d2701c9757538f76c4d35"
+        },
+        {
+          "page": 17,
+          "sha256": "648d06025de57f8c4218af0f913becfa56758fd5546fc1bc5cf6a1e1fbb7e384"
+        },
+        {
+          "page": 18,
+          "sha256": "1920c904947764a02fd81bd9d2999fedc584524c0ed97e2402f55f7766f66e64"
+        },
+        {
+          "page": 19,
+          "sha256": "7114c1ec6d894c43e3124b5e496f3ff95c70dbbf30dc6c78128f6bd13314c787"
+        },
+        {
+          "page": 20,
+          "sha256": "56148bcb3ec0c8af51f1d83b39c34149549031e67c9db7f74c46791dc4191795"
+        },
+        {
+          "page": 21,
+          "sha256": "0d2f05d5aed8b22491012363216ed74fef1a1274ab366b4270c9a4ef7407a666"
+        },
+        {
+          "page": 22,
+          "sha256": "d5dfb68cd5e656dd3933e9314893f750e0af54cbaa9ecdf1c941dccddde94d1a"
+        },
+        {
+          "page": 23,
+          "sha256": "335bea42e507644d5ee7913d00c5783e87c4514921362ffc17331f61b903f928"
+        },
+        {
+          "page": 24,
+          "sha256": "6993f50d4110f9349d5de6214dea08185b092af05017d871844b8dab9f25c143"
+        },
+        {
+          "page": 25,
+          "sha256": "db8bcc6591b17332ee0a0bc4a8a21fac295f95e694599a1830a6111240caaabb"
+        },
+        {
+          "page": 26,
+          "sha256": "9679372a844150fd7a9dbd8ea1aa48a294723b116aac26dc3a90102e7aabdc15"
+        },
+        {
+          "page": 27,
+          "sha256": "7afd567c644050e2af9b9e89ba8fd763f823f2867091f20eba7aa5177b79d30e"
+        },
+        {
+          "page": 28,
+          "sha256": "31de019975ce1b8729f51647bed4b9a7bbceb9c922902638a0dd942a7055c099"
+        }
+      ]
+    },
+    {
+      "key": "ADMIN-USER-GUIDE",
+      "filename": "AB Collections \u2014 Admin User Guide.pdf",
+      "pages": 47,
+      "bytes": 4002819,
+      "sha256": "3b0ac38f219941e825a2a27bdb3d358c6d221076e706deec56e2b526564cdf8a",
+      "internal_links": 35,
+      "uri_links": [
+        "https://github.com/boutiquemiyapur/boutique",
+        "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf",
+        "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf",
+        "AB%20Collections%20%E2%80%94%20Service%20Access%20%26%20Ownership%20Handover.pdf",
+        "AB%20Collections%20%E2%80%94%20Service%20Access%20%26%20Ownership%20Handover.pdf",
+        "../../planning/publishing/OWNER-VERIFICATION-CHECKLIST.md#owner-confirmed-facts",
+        "../../../src/App.tsx",
+        "../../../src/components/auth/AuthPage.tsx",
+        "../../../src/firebase/auth.ts",
+        "../../../src/components/admin/AdminPortalPage.tsx",
+        "../../../src/services/cmsRepository.ts",
+        "../../../src/components/auth/AuthPage.tsx",
+        "../../../src/firebase/auth.ts",
+        "../../../src/components/admin/AdminPortalPage.tsx",
+        "../../../src/utils/paymentState.ts",
+        "../../../src/utils/inventoryData.ts",
+        "../../../src/components/admin/ProductEditor.tsx",
+        "../../../src/utils/productData.ts",
+        "../../../src/services/cmsRepository.ts",
+        "../../../src/components/admin/AdminPortalPage.tsx",
+        "../../../src/services/cmsRepository.ts",
+        "../../../src/utils/productData.ts",
+        "../../../src/components/admin/AdminPortalPage.tsx",
+        "../../../src/services/cmsRepository.ts",
+        "../../../src/utils/productData.ts",
+        "../../../src/components/admin/AdminPortalPage.tsx",
+        "../../../src/utils/categoryData.ts",
+        "../../../src/services/cmsRepository.ts",
+        "../../../src/utils/homeCollections.ts",
+        "../../../src/components/admin/AdminPortalPage.tsx",
+        "../../../src/utils/homeCollections.ts",
+        "../../../src/components/home/ShopByCollection.tsx",
+        "../../../src/components/admin/ProductEditor.tsx",
+        "../../../src/utils/productPricing.ts",
+        "../../../server/payments/checkout.ts",
+        "../../../src/components/admin/ProductEditor.tsx",
+        "../../../src/utils/productData.ts",
+        "../../../server/orders/inventory.ts",
+        "../../../src/components/admin/InventoryManager.tsx",
+        "../../../src/utils/inventoryData.ts",
+        "../../../src/services/cmsRepository.ts",
+        "../../../server/payments/service.ts",
+        "../../../src/components/admin/MediaUploader.tsx",
+        "../../../src/services/mediaUploadService.ts",
+        "../../../api/cloudinary/sign.ts",
+        "../../../src/services/cmsRepository.ts",
+        "../../../src/components/admin/AdminPortalPage.tsx",
+        "../../../src/components/home/HeroBanner.tsx",
+        "../../../src/services/cmsRepository.ts",
+        "../../../src/components/admin/AdminPortalPage.tsx",
+        "../../../src/services/cmsRepository.ts",
+        "../../../src/components/home/StorefrontHomePage.tsx",
+        "../../../src/components/pages/AboutArtisansPage.tsx",
+        "../../../src/components/admin/AdminPortalPage.tsx",
+        "../../../src/components/pages/ContactConciergePage.tsx",
+        "../../../src/config/brand.tsx",
+        "../../../src/config/seo.ts",
+        "../../../src/components/admin/SaleCampaignManager.tsx",
+        "../../../src/utils/saleCampaigns.ts",
+        "../../../server/sales/campaigns.ts",
+        "../../../src/components/admin/SaleCampaignManager.tsx",
+        "../../../server/sales/campaigns.ts",
+        "../../../src/utils/saleCampaigns.ts",
+        "../../../src/hooks/useCampaignCatalog.ts",
+        "../../../server/payments/checkout.ts",
+        "../../../src/components/admin/SaleCampaignManager.tsx",
+        "../../../server/sales/campaigns.ts",
+        "../../../src/components/admin/AdminPortalPage.tsx",
+        "../../../src/context/StoreContext.tsx",
+        "../../../src/services/commerceRepository.ts",
+        "../../../server/payments/checkout.ts",
+        "../../../src/components/cart/CartDrawer.tsx",
+        "../../../src/components/admin/AdminPortalPage.tsx",
+        "../../../src/services/cmsRepository.ts",
+        "../../../src/components/admin/CustomerEnquiriesPanel.tsx",
+        "../../../src/services/contactMessageRepository.ts",
+        "../../../src/utils/whatsapp.ts",
+        "../../../src/components/admin/AdminOrders.tsx",
+        "../../../src/utils/orderReporting.ts",
+        "../../../src/utils/paymentState.ts",
+        "../../../server/payments/provider.ts",
+        "../../../api/orders/create.ts",
+        "../../../src/components/admin/AdminOrders.tsx",
+        "../../../server/orders/fulfil.ts",
+        "../../../src/services/commerceRepository.ts",
+        "../../../src/components/admin/AdminOrders.tsx",
+        "../../../src/utils/orderReporting.ts",
+        "../../../src/components/admin/AdminCancellationPanel.tsx",
+        "../../../src/utils/cancellationPolicy.ts",
+        "../../../server/orders/cancellation.ts",
+        "../../../src/components/common/CancellationStatus.tsx",
+        "../../../src/components/admin/AdminRefundSettings.tsx",
+        "../../../src/components/admin/RefundConfirmationDialog.tsx",
+        "../../../server/orders/refundSettings.ts",
+        "../../../server/orders/refundPolicy.ts",
+        "../../../src/components/admin/AdminRefundActions.tsx",
+        "../../../server/orders/cancellation.ts",
+        "../../../src/services/refundManagementClient.ts",
+        "../../../src/components/admin/AdminRefundActions.tsx",
+        "../../../server/orders/cancellation.ts",
+        "../../../server/payments/provider.ts",
+        "../../../src/components/common/CancellationStatus.tsx",
+        "../../../src/components/admin/AdminRefundActions.tsx",
+        "../../../server/orders/cancellation.ts",
+        "../../../api/payments/reconcile.ts",
+        "../../../src/components/admin/AdminPortalPage.tsx",
+        "../../../src/utils/inventoryData.ts",
+        "../../../src/components/admin/AdminPortalPage.tsx",
+        "../../../src/utils/checkoutTotals.ts",
+        "../../../server/payments/checkout.ts",
+        "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf#page=17",
+        "AB%20Collections%20%E2%80%94%20Service%20Access%20%26%20Ownership%20Handover.pdf"
+      ],
+      "text_characters": 67363,
+      "source_blocks": 566,
+      "blocks_not_contiguous": 0,
+      "pending_source": 10,
+      "pending_pdf": 11,
+      "page_details": [
+        {
+          "page": 1,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1262
+        },
+        {
+          "page": 2,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 783
+        },
+        {
+          "page": 3,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1849
+        },
+        {
+          "page": 4,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2610
+        },
+        {
+          "page": 5,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 912
+        },
+        {
+          "page": 6,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 324
+        },
+        {
+          "page": 7,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1688
+        },
+        {
+          "page": 8,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 778
+        },
+        {
+          "page": 9,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 381
+        },
+        {
+          "page": 10,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2628
+        },
+        {
+          "page": 11,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1724
+        },
+        {
+          "page": 12,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 345
+        },
+        {
+          "page": 13,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2992
+        },
+        {
+          "page": 14,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 331
+        },
+        {
+          "page": 15,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2959
+        },
+        {
+          "page": 16,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1828
+        },
+        {
+          "page": 17,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 385
+        },
+        {
+          "page": 18,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 357
+        },
+        {
+          "page": 19,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 390
+        },
+        {
+          "page": 20,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1708
+        },
+        {
+          "page": 21,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 475
+        },
+        {
+          "page": 22,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 3069
+        },
+        {
+          "page": 23,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1087
+        },
+        {
+          "page": 24,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 371
+        },
+        {
+          "page": 25,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 339
+        },
+        {
+          "page": 26,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2299
+        },
+        {
+          "page": 27,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2732
+        },
+        {
+          "page": 28,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 378
+        },
+        {
+          "page": 29,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1796
+        },
+        {
+          "page": 30,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2403
+        },
+        {
+          "page": 31,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 396
+        },
+        {
+          "page": 32,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2984
+        },
+        {
+          "page": 33,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 944
+        },
+        {
+          "page": 34,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 440
+        },
+        {
+          "page": 35,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1816
+        },
+        {
+          "page": 36,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 500
+        },
+        {
+          "page": 37,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 3041
+        },
+        {
+          "page": 38,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2505
+        },
+        {
+          "page": 39,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 595
+        },
+        {
+          "page": 40,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 500
+        },
+        {
+          "page": 41,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2161
+        },
+        {
+          "page": 42,
+          "size_points": [
+            1191.1199951171875,
+            841.9199829101562
+          ],
+          "text_characters": 485
+        },
+        {
+          "page": 43,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2165
+        },
+        {
+          "page": 44,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2715
+        },
+        {
+          "page": 45,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1990
+        },
+        {
+          "page": 46,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 785
+        },
+        {
+          "page": 47,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2112
+        }
+      ],
+      "version": "1.3"
+    },
+    {
+      "key": "SERVICE-OWNERSHIP-HANDOVER",
+      "filename": "AB Collections \u2014 Service Access & Ownership Handover.pdf",
+      "pages": 23,
+      "bytes": 531341,
+      "sha256": "4a6f5ce9bd1740413ef0860780798f9a61c6c8fe0021b7888e908095edaacb5c",
+      "internal_links": 17,
+      "uri_links": [
+        "https://github.com/boutiquemiyapur/boutique",
+        "AB%20Collections%20%E2%80%94%20Admin%20User%20Guide.pdf",
+        "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf",
+        "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf",
+        "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf",
+        "../../planning/publishing/OWNER-VERIFICATION-CHECKLIST.md#owner-confirmed-facts",
+        "../../planning/publishing/OWNER-VERIFICATION-CHECKLIST.md#owner-confirmed-facts",
+        "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf#page=4",
+        "../../../vercel.json",
+        "../../../api",
+        "../../../src/firebase/config.ts",
+        "../../../server/payments/environment.ts",
+        "../../../server/payments/environment.ts",
+        "../../../server/payments/provider.ts",
+        "../../../server/payments/service.ts",
+        "../../../server/payments/service.ts",
+        "../../../src/services/mediaUploadService.ts",
+        "../../../api/cloudinary/sign.ts",
+        "../../../api/payments/reconcile.ts",
+        "../../../vercel.json",
+        "../../../package.json",
+        "../../../.gitignore",
+        "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf#page=6",
+        "../../../vercel.json",
+        "../../../scripts/check-vercel-function-budget.mjs",
+        "../../../vite.config.ts",
+        "../../../api/payments/reconcile.ts",
+        "../../../src/firebase/auth.ts",
+        "../../../server/payments/http.ts",
+        "../../../firestore.rules",
+        "../../../firestore.indexes.json",
+        "../../../firebase.json",
+        "../../../scripts/set-admin-claim.mjs",
+        "../../../api/orders/create.ts",
+        "../../../server/payments/provider.ts",
+        "../../../api/payments/webhook.ts",
+        "../../../server/orders/refundSettings.ts",
+        "../../../server/orders/cancellation.ts",
+        "../../../api/payments/reconcile.ts",
+        "../../../api/cloudinary/sign.ts",
+        "../../../src/services/mediaUploadService.ts",
+        "../../../src/services/cmsRepository.ts",
+        "../../../src/config/brand.tsx",
+        "../../../src/config/seo.ts",
+        "../../../index.html",
+        "../../../api/payments/reconcile.ts",
+        "../../../vercel.json",
+        "../../../src/components/admin/CustomerEnquiriesPanel.tsx",
+        "../../../src/utils/whatsapp.ts",
+        "../../../src/components/pages/ContactConciergePage.tsx",
+        "../../../src/firebase/auth.ts",
+        "../../../src/components/home/StorefrontHomePage.tsx",
+        "../../../index.html",
+        "../../../src/components/auth/AuthPage.tsx",
+        "../../../src/services/paymentClient.ts",
+        "../../../src/components/admin/AdminOrders.tsx",
+        "../../../package.json",
+        "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf#page=27",
+        "../../../server/payments/environment.ts",
+        "../../../vite.config.ts",
+        "../../../src/utils/orderReporting.ts",
+        "../../../server/payments/service.ts",
+        "../../../server/payments/service.ts",
+        "../../../firestore.indexes.json",
+        "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf#page=20",
+        "../../../src/components/admin/AdminRefundSettings.tsx",
+        "../../../server/payments/environment.ts",
+        "../../../server/orders/cancellation.ts",
+        "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf",
+        "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf",
+        "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf",
+        "AB%20Collections%20%E2%80%94%20Admin%20User%20Guide.pdf",
+        "../../planning/DOCUMENTATION-PLAN.md"
+      ],
+      "text_characters": 43631,
+      "source_blocks": 385,
+      "blocks_not_contiguous": 0,
+      "pending_source": 88,
+      "pending_pdf": 89,
+      "page_details": [
+        {
+          "page": 1,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1435
+        },
+        {
+          "page": 2,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 706
+        },
+        {
+          "page": 3,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 675
+        },
+        {
+          "page": 4,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1262
+        },
+        {
+          "page": 5,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2092
+        },
+        {
+          "page": 6,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2233
+        },
+        {
+          "page": 7,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2625
+        },
+        {
+          "page": 8,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1820
+        },
+        {
+          "page": 9,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2081
+        },
+        {
+          "page": 10,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2653
+        },
+        {
+          "page": 11,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2436
+        },
+        {
+          "page": 12,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1802
+        },
+        {
+          "page": 13,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1990
+        },
+        {
+          "page": 14,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1749
+        },
+        {
+          "page": 15,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2473
+        },
+        {
+          "page": 16,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2690
+        },
+        {
+          "page": 17,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 607
+        },
+        {
+          "page": 18,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2473
+        },
+        {
+          "page": 19,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2528
+        },
+        {
+          "page": 20,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2200
+        },
+        {
+          "page": 21,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2334
+        },
+        {
+          "page": 22,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1180
+        },
+        {
+          "page": 23,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1565
+        }
+      ],
+      "version": "1.3",
+      "path": "docs/releases/final/AB Collections \u2014 Service Access & Ownership Handover.pdf",
+      "rendered_pages": [
+        {
+          "page": 1,
+          "sha256": "e83eb7abc5268d0346eb6025a77d2bffa4abe36d3f26c32e019d7ca2ad954723"
+        },
+        {
+          "page": 2,
+          "sha256": "e36a6d488182b25082706319e81d4c78fe20434a238a9310aebc9c67b5e77da9"
+        },
+        {
+          "page": 3,
+          "sha256": "569b843d99a95b57ee9e0393012f5be44f870ba1dbfa39af8e1f4740f10deef9"
+        },
+        {
+          "page": 4,
+          "sha256": "9037eaab88988ecb09e71f7b0718726b93f56fdbed1d9b0a8c2cfcdcd78700ef"
+        },
+        {
+          "page": 5,
+          "sha256": "fe3ff9b7653ab1932e8c3cf8a5d8919c979c3d62af1411bdd39f0fa463203acf"
+        },
+        {
+          "page": 6,
+          "sha256": "fa890fbf2f79c4e30923ed76c2bdb9f55d97a931f4f8c86969ac457852b1b4a1"
+        },
+        {
+          "page": 7,
+          "sha256": "d512e260b8a26b3a4b3fd2b66a405610e5e34f3ba5d732970ba7f3008a4529d4"
+        },
+        {
+          "page": 8,
+          "sha256": "c8c1a688c3f1ec258bf62e61d30ac6682f6139f60e46d6c43cd5fe4fe1bde563"
+        },
+        {
+          "page": 9,
+          "sha256": "62967c1e85150db54d465cc7364923b5ab9aed458defa1da2bb5e8aefcb8242f"
+        },
+        {
+          "page": 10,
+          "sha256": "10dee50308cbd3fe40258a5a7ab6b80a00fadfc6d92e8fe6e17918a4cf9652ca"
+        },
+        {
+          "page": 11,
+          "sha256": "343a7093b206f65595a7f7303c10c4cb73fc7a34fdd38978f425db2dabcf55b1"
+        },
+        {
+          "page": 12,
+          "sha256": "56117accabc48d27c43e90b1c951e34b33802c2239b9a36633ec5dcbe4645829"
+        },
+        {
+          "page": 13,
+          "sha256": "ba687a16b8a589e9f5b9c69ad316aa007750785eae4dd73ee5e9fcefe1393269"
+        },
+        {
+          "page": 14,
+          "sha256": "e86eff8aedea959d54cec61806690152b1a592ca87aa479b1276db4d9911c92d"
+        },
+        {
+          "page": 15,
+          "sha256": "ac37906f1b1bf691b2edb81e482d162487d86f8e84769f0c0c4ff5882fecdbba"
+        },
+        {
+          "page": 16,
+          "sha256": "26c78731dd1d626dd772f93afd4d1c3d7fa3a5e6f674d88f839867d17e1b511b"
+        },
+        {
+          "page": 17,
+          "sha256": "598613bf442e7f424385842e7b0d0dc5947dfb2ea3fef8e7f9812b15834a828f"
+        },
+        {
+          "page": 18,
+          "sha256": "ca4b0928b0f05caacde4f261ecbe349764a9d43b5e304b3e7fcf2ec9511280ee"
+        },
+        {
+          "page": 19,
+          "sha256": "8cd32dc644f258f6e27c4dc876089b1ddfa59261e69ca605ca0543ea6a46c74d"
+        },
+        {
+          "page": 20,
+          "sha256": "3aac104012636c09cca131335beb3dce8c36727b2e033119332c2236737979fa"
+        },
+        {
+          "page": 21,
+          "sha256": "a6b8103a7438dd0da8044a77717999508bb0d21a85791340099987e98d215bbb"
+        },
+        {
+          "page": 22,
+          "sha256": "7b30cef4767ee9edc6b910b3a09158c776040767c133e4c248fc1840ec923b60"
+        },
+        {
+          "page": 23,
+          "sha256": "ac7d8dfa8aaee13d55d7cf012b0d696c69fe55a5a5da6dc85050111c83a45257"
+        }
+      ]
+    }
+  ],
+  "source_validation": {
+    "checked_markdown_files": 6,
+    "local_links": 1068,
+    "diagram_source_references": 46,
+    "errors": [],
+    "external_checks": [
+      {
+        "url": "https://github.com/boutiquemiyapur/boutique.git",
+        "status": 200,
+        "final_url": "https://github.com/boutiquemiyapur/boutique",
+        "scope": "Unauthenticated read-only HEAD; no ownership/access proof"
+      }
+    ],
+    "pending_labels": {
+      "docs/source/ADMIN-USER-GUIDE.md": 8,
+      "docs/source/DEVELOPER-OPERATIONS.md": 16,
+      "docs/source/SERVICE-OWNERSHIP-HANDOVER.md": 112,
+      "docs/source/TECHNICAL-ARCHITECTURE.md": 13,
+      "docs/planning/PHASE-1-EVIDENCE-AUDIT.md": 0,
+      "docs/planning/DOCUMENTATION-PLAN.md": 0
+    },
+    "screenshot_placeholders": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S11",
+      "S12",
+      "S13",
+      "S14",
+      "S15",
+      "S16"
+    ],
+    "permitted_document_updates": [
+      "docs/diagrams/04-payment.mmd",
+      "docs/diagrams/08-refund.mmd",
+      "docs/source/ADMIN-USER-GUIDE.md",
+      "docs/source/DEVELOPER-OPERATIONS.md",
+      "docs/source/SERVICE-OWNERSHIP-HANDOVER.md",
+      "docs/source/TECHNICAL-ARCHITECTURE.md"
+    ],
+    "application_and_index_preserved": true,
+    "record_scope": "Historical Phase 4 aggregate; current Ownership checks are in OWNERSHIP-v1.3-QA.json."
+  },
+  "pdf_links": {
+    "uri_annotations": 541,
+    "same_volume_annotations": 120,
+    "errors": [],
+    "verification_scope": "Ownership v1.3 checked now; unchanged companion checks retained from prior releases.",
+    "external_availability_rechecked": false
+  },
+  "diagrams": [
+    {
+      "source": "docs\\diagrams\\01-system-architecture.mmd",
+      "svg": "docs\\diagrams\\rendered\\01-system-architecture.svg",
+      "width": 1422.92578125,
+      "height": 767.0872192382812,
+      "source_sha256": "4e0aad08c8e8de6b16b9236dd95eb73a86a11560e7076cccc4ad2fa83f4dbb14"
+    },
+    {
+      "source": "docs\\diagrams\\02-frontend-data-flow.mmd",
+      "svg": "docs\\diagrams\\rendered\\02-frontend-data-flow.svg",
+      "width": 956.6953125,
+      "height": 742,
+      "source_sha256": "05923d9ceca0422837edee83a5a27c48976d1d7f55249f46c1edd9f361eb75e2"
+    },
+    {
+      "source": "docs\\diagrams\\03-authentication.mmd",
+      "svg": "docs\\diagrams\\rendered\\03-authentication.svg",
+      "width": 1176,
+      "height": 1190,
+      "source_sha256": "10ab1378b0ac9946fb855dd5f520d8434ed553ef876512e5dbeb8ba1b69d011b"
+    },
+    {
+      "source": "docs\\diagrams\\04-payment.mmd",
+      "svg": "docs\\diagrams\\rendered\\04-payment.svg",
+      "width": 796,
+      "height": 1796,
+      "source_sha256": "3a6a6c715c320fcba182385dd746fde75d16a6b6e0dbbe12f8acc968b1636d3a"
+    },
+    {
+      "source": "docs\\diagrams\\05-payment-reservation-states.mmd",
+      "svg": "docs\\diagrams\\rendered\\05-payment-reservation-states.svg",
+      "width": 2922.576171875,
+      "height": 925,
+      "source_sha256": "373f162f76e66a97a205e99fa154ae38305978f2549a6d8a7abd38720dabccc7"
+    },
+    {
+      "source": "docs\\diagrams\\06-webhook-reconciliation.mmd",
+      "svg": "docs\\diagrams\\rendered\\06-webhook-reconciliation.svg",
+      "width": 980,
+      "height": 1442,
+      "source_sha256": "f0e4a0225d9e92c8c51d6dccd1cad8a1a9eef1a939d43458f7373c31dd1f8654"
+    },
+    {
+      "source": "docs\\diagrams\\07-database.mmd",
+      "svg": "docs\\diagrams\\rendered\\07-database.svg",
+      "width": 2199.958984375,
+      "height": 681,
+      "source_sha256": "baffc6fc2ead5ef1a7d080c3163bc991fa7ecf5c0064c0b12558142e11197ec0"
+    },
+    {
+      "source": "docs\\diagrams\\08-refund.mmd",
+      "svg": "docs\\diagrams\\rendered\\08-refund.svg",
+      "width": 980,
+      "height": 1526,
+      "source_sha256": "ef0fa8060f64eb2a9190001428fbf5f2576503154c75a57285da0b19c1dca82f"
+    },
+    {
+      "source": "docs\\diagrams\\09-media-upload.mmd",
+      "svg": "docs\\diagrams\\rendered\\09-media-upload.svg",
+      "width": 980,
+      "height": 833,
+      "source_sha256": "c4970f626c301f708518e9b93c6c29267e759d952f9d92d918403ad7b1d88477"
+    },
+    {
+      "source": "docs\\diagrams\\10-deployment.mmd",
+      "svg": "docs\\diagrams\\rendered\\10-deployment.svg",
+      "width": 1677.37890625,
+      "height": 799,
+      "source_sha256": "673e125d0b03fd4a74c1b9feddd99768c6e36c6fb7d573ea1256242bb3e4a9b2"
+    },
+    {
+      "source": "docs\\diagrams\\11-environments.mmd",
+      "svg": "docs\\diagrams\\rendered\\11-environments.svg",
+      "width": 820.150390625,
+      "height": 862.1484375,
+      "source_sha256": "c6a5a623bad16f3ca74181b3d36f2e2f24cf8e24a77147a195ab4be08b1dbbb4"
+    },
+    {
+      "source": "docs\\diagrams\\12-troubleshooting.mmd",
+      "svg": "docs\\diagrams\\rendered\\12-troubleshooting.svg",
+      "width": 1534.8046875,
+      "height": 927.9140625,
+      "source_sha256": "561b42796ea670b85c3a0e12181eb05b202d0469a6fc2efe22b8e5d29bc6799a"
+    }
+  ],
+  "source_hashes": {
+    "docs/source/ADMIN-USER-GUIDE.md": "ae318f7000169fa7dd4e4afe6a59473ed81ae8e85cdda0f3e89537d976e4803d",
+    "docs/source/DEVELOPER-OPERATIONS.md": "e827c4a5618308a0944d65c54b0a45fca6caf90a66773a780c4394559ff12fdf",
+    "docs/source/SERVICE-OWNERSHIP-HANDOVER.md": "8c6e84736f1e60a3e1743dc3c9f65c7d3deb3ee2ae28fb26b82aa759d5376a17",
+    "docs/source/TECHNICAL-ARCHITECTURE.md": "7c1a97f982b58bbf15e60dd7861d80ed7eabe340c9b22765b576b60531d28ee8",
+    "docs/diagrams/01-system-architecture.mmd": "4e0aad08c8e8de6b16b9236dd95eb73a86a11560e7076cccc4ad2fa83f4dbb14",
+    "docs/diagrams/02-frontend-data-flow.mmd": "05923d9ceca0422837edee83a5a27c48976d1d7f55249f46c1edd9f361eb75e2",
+    "docs/diagrams/03-authentication.mmd": "10ab1378b0ac9946fb855dd5f520d8434ed553ef876512e5dbeb8ba1b69d011b",
+    "docs/diagrams/04-payment.mmd": "3a6a6c715c320fcba182385dd746fde75d16a6b6e0dbbe12f8acc968b1636d3a",
+    "docs/diagrams/05-payment-reservation-states.mmd": "373f162f76e66a97a205e99fa154ae38305978f2549a6d8a7abd38720dabccc7",
+    "docs/diagrams/06-webhook-reconciliation.mmd": "f0e4a0225d9e92c8c51d6dccd1cad8a1a9eef1a939d43458f7373c31dd1f8654",
+    "docs/diagrams/07-database.mmd": "baffc6fc2ead5ef1a7d080c3163bc991fa7ecf5c0064c0b12558142e11197ec0",
+    "docs/diagrams/08-refund.mmd": "ef0fa8060f64eb2a9190001428fbf5f2576503154c75a57285da0b19c1dca82f",
+    "docs/diagrams/09-media-upload.mmd": "c4970f626c301f708518e9b93c6c29267e759d952f9d92d918403ad7b1d88477",
+    "docs/diagrams/10-deployment.mmd": "673e125d0b03fd4a74c1b9feddd99768c6e36c6fb7d573ea1256242bb3e4a9b2",
+    "docs/diagrams/11-environments.mmd": "c6a5a623bad16f3ca74181b3d36f2e2f24cf8e24a77147a195ab4be08b1dbbb4",
+    "docs/diagrams/12-troubleshooting.mmd": "561b42796ea670b85c3a0e12181eb05b202d0469a6fc2efe22b8e5d29bc6799a",
+    "docs/planning/publishing/publish-owner-admin-sync.py": "6da74cc2543743b5717112f7b1b99b6fd209b9d2022c1923ad40c0bb74491fba",
+    "docs/planning/publishing/paginate-owner-admin-sync.js": "0f4e0e0f94a03db4d6751aa512041c8a98a2a0fda3f6312e154e7002f830faf7",
+    "docs/planning/publishing/publication-owner-admin-sync.css": "33e1dcb2148a30542d662f326210881ef4aed97101a47844bca31272ee2ed364",
+    "docs/planning/publishing/ADMIN-USER-GUIDE-v1.3.html": "baffd9b525c296ccbcefc0c41c88b26cc2a7fc806376db33ae2868e0e60df031",
+    "docs/planning/publishing/SERVICE-OWNERSHIP-HANDOVER-v1.2.html": "e9e7266863edfe1bb2364404fa63776ea5cba61dcba3027820d36ca4a2b8d31d",
+    "docs/planning/publishing/OWNER-VERIFICATION-CHECKLIST.md": "03371a9b3d478f2ef6d8612819de26180dbe1a0a10d91e0a3b6f420e5a390e64",
+    "docs/planning/publishing/publish-ownership-scope-v1.3.py": "6e0af818448e4de568b007d6ca4f50f62b6e3c5bf5e6393846bcd56f3e5e17a5",
+    "docs/planning/publishing/finalize-ownership-scope-v1.3.py": "ae0ce8c5c47febc23d15748a0b07fc9737f1962ba64e5f65440ddfe2494e764a",
+    "docs/planning/publishing/paginate-ownership-scope-v1.3.js": "978864faada25d482da7d0d3d85033be0691e61edac105885238d53a375c02d5",
+    "docs/planning/publishing/SERVICE-OWNERSHIP-HANDOVER-v1.3.html": "33d776078751afcc73468c0f9ad7b8329545025f46f3d55b7872ee67ad8ffcf2"
+  },
+  "isolated_tests": {
+    "passed": 105,
+    "failed": 0,
+    "skipped": 0
+  },
+  "visual_review": {
+    "pages_reviewed": 142,
+    "current_pages_reviewed": 23,
+    "method": "All 23 Ownership v1.3 pages visually inspected; 119 unchanged companion pages retain prior reviews.",
+    "observed_clipping_or_overlap": false
+  },
+  "admin_v1_2": {
+    "qa_record": "ADMIN-v1.2-QA.json",
+    "pages": 47,
+    "screenshots": 16,
+    "redacted": 6,
+    "scope": "Admin-only current validation; other original validation fields remain historical v1.1 evidence"
+  },
+  "historical_v1_1_aggregates": {
+    "pdf_links": {
+      "uri_annotations": 540,
+      "cross_pdf_links": 28,
+      "http_targets": [
+        "https://github.com/boutiquemiyapur/boutique"
+      ],
+      "errors": []
+    },
+    "visual_review": {
+      "pages_reviewed": 125,
+      "method": "All final-page contact sheets, with enlarged dense-table/code/diagram checks",
+      "observed_clipping_or_overlap": false
+    }
+  },
+  "owner_confirmation_update": {
+    "recorded_date": "2026-11-05",
+    "timezone": "Asia/Calcutta",
+    "evidence_class": "Owner statement in current conversation",
+    "evidence_record": "docs/planning/publishing/OWNER-VERIFICATION-CHECKLIST.md#owner-confirmed-facts",
+    "client_owned_services": [
+      "GoDaddy",
+      "GitHub",
+      "Vercel",
+      "Firebase",
+      "Cloudinary",
+      "Razorpay"
+    ],
+    "recurring_bills_paid_by": "Client",
+    "store_admin_access_control": "Client exclusively",
+    "account_handover": "Complete (owner-confirmed)",
+    "deployed_website_acceptance": "Accepted by client (owner-confirmed)",
+    "screenshot_origin": "All 16 S01-S16 actual Production captures (owner-verified)",
+    "future_maintenance_and_technical_support": "Pavan",
+    "backup_and_recovery_responsibility": "Not yet decided",
+    "independent_hosted_review_performed": false,
+    "pdfs_regenerated": false,
+    "published_pdf_source_hashes_are_historical": true,
+    "current_markdown_versions": {
+      "SERVICE-OWNERSHIP-HANDOVER": "1.2",
+      "ADMIN-USER-GUIDE": "1.3"
+    },
+    "checklist_question_status_counts": {
+      "CONFIRMED": 7,
+      "ACTION REQUIRED": 109,
+      "PARTIALLY CONFIRMED": 35
+    },
+    "document_sha256_at_owner_confirmation_edit": {
+      "docs/planning/publishing/OWNER-VERIFICATION-CHECKLIST.md": "b21c4718be64abefe867ea3f3a502ac4440628bcb2fd50fdff53412d125f79ef",
+      "docs/source/SERVICE-OWNERSHIP-HANDOVER.md": "9a45e73c29e2638aa5aa2aabdf1c246ebb301559ce5663ef695eea2d54a2857e",
+      "docs/source/ADMIN-USER-GUIDE.md": "3a0564e192777b853eadc381696ec48eb48249bffe1c13d4c5fd7a0771bdebc9",
+      "docs/planning/publishing/SCREENSHOT-CHECKLIST.md": "9ea9c20bfb081c71e71fd8f4c2d63b5837b00053a6eee886de4a272ffc3b796b",
+      "docs/planning/publishing/SCREENSHOT-VERIFICATION-REPORT.md": "993290792c3e4e4829a413d83dec29193d769df68244331b0ff8875666a4ec3a",
+      "docs/releases/final/README.md": "d69a718237325788cb9fa5f569efa4e14ca28b60153d11ac414b9693af0fb05e",
+      "docs/releases/final/QA-REPORT.md": "f505744a5f7ea36d0d305828d7a850077cbedede0bb7cb7a10da06746acfd22b"
+    },
+    "record_scope": "Historical record before Ownership v1.3 scope clarification; backup wording superseded by ownership_scope_update."
+  },
+  "publication_history_before_owner_admin_sync": {
+    "pdfs": {
+      "ADMIN-USER-GUIDE": {
+        "key": "ADMIN-USER-GUIDE",
+        "filename": "AB Collections \u2014 Admin User Guide.pdf",
+        "pages": 47,
+        "bytes": 3997427,
+        "sha256": "0b74152d2cb7237e2b4c2ab07078c677ec7b59690f46d7d824cbcdf48234c1e2",
+        "internal_links": 35,
+        "uri_links": [
+          "https://github.com/boutiquemiyapur/boutique",
+          "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf",
+          "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf",
+          "AB%20Collections%20%E2%80%94%20Service%20Access%20%26%20Ownership%20Handover.pdf",
+          "AB%20Collections%20%E2%80%94%20Service%20Access%20%26%20Ownership%20Handover.pdf",
+          "../../../src/App.tsx",
+          "../../../src/components/auth/AuthPage.tsx",
+          "../../../src/firebase/auth.ts",
+          "../../../src/components/admin/AdminPortalPage.tsx",
+          "../../../src/services/cmsRepository.ts",
+          "../../../src/components/auth/AuthPage.tsx",
+          "../../../src/firebase/auth.ts",
+          "../../../src/components/admin/AdminPortalPage.tsx",
+          "../../../src/utils/paymentState.ts",
+          "../../../src/utils/inventoryData.ts",
+          "../../../src/components/admin/ProductEditor.tsx",
+          "../../../src/utils/productData.ts",
+          "../../../src/services/cmsRepository.ts",
+          "../../../src/components/admin/AdminPortalPage.tsx",
+          "../../../src/services/cmsRepository.ts",
+          "../../../src/utils/productData.ts",
+          "../../../src/components/admin/AdminPortalPage.tsx",
+          "../../../src/services/cmsRepository.ts",
+          "../../../src/utils/productData.ts",
+          "../../../src/components/admin/AdminPortalPage.tsx",
+          "../../../src/utils/categoryData.ts",
+          "../../../src/services/cmsRepository.ts",
+          "../../../src/utils/homeCollections.ts",
+          "../../../src/components/admin/AdminPortalPage.tsx",
+          "../../../src/utils/homeCollections.ts",
+          "../../../src/components/home/ShopByCollection.tsx",
+          "../../../src/components/admin/ProductEditor.tsx",
+          "../../../src/utils/productPricing.ts",
+          "../../../server/payments/checkout.ts",
+          "../../../src/components/admin/ProductEditor.tsx",
+          "../../../src/utils/productData.ts",
+          "../../../server/orders/inventory.ts",
+          "../../../src/components/admin/InventoryManager.tsx",
+          "../../../src/utils/inventoryData.ts",
+          "../../../src/services/cmsRepository.ts",
+          "../../../server/payments/service.ts",
+          "../../../src/components/admin/MediaUploader.tsx",
+          "../../../src/services/mediaUploadService.ts",
+          "../../../api/cloudinary/sign.ts",
+          "../../../src/services/cmsRepository.ts",
+          "../../../src/components/admin/AdminPortalPage.tsx",
+          "../../../src/components/home/HeroBanner.tsx",
+          "../../../src/services/cmsRepository.ts",
+          "../../../src/components/admin/AdminPortalPage.tsx",
+          "../../../src/services/cmsRepository.ts",
+          "../../../src/components/home/StorefrontHomePage.tsx",
+          "../../../src/components/pages/AboutArtisansPage.tsx",
+          "../../../src/components/admin/AdminPortalPage.tsx",
+          "../../../src/components/pages/ContactConciergePage.tsx",
+          "../../../src/config/brand.tsx",
+          "../../../src/config/seo.ts",
+          "../../../src/components/admin/SaleCampaignManager.tsx",
+          "../../../src/utils/saleCampaigns.ts",
+          "../../../server/sales/campaigns.ts",
+          "../../../src/components/admin/SaleCampaignManager.tsx",
+          "../../../server/sales/campaigns.ts",
+          "../../../src/utils/saleCampaigns.ts",
+          "../../../src/hooks/useCampaignCatalog.ts",
+          "../../../server/payments/checkout.ts",
+          "../../../src/components/admin/SaleCampaignManager.tsx",
+          "../../../server/sales/campaigns.ts",
+          "../../../src/components/admin/AdminPortalPage.tsx",
+          "../../../src/context/StoreContext.tsx",
+          "../../../src/services/commerceRepository.ts",
+          "../../../server/payments/checkout.ts",
+          "../../../src/components/cart/CartDrawer.tsx",
+          "../../../src/components/admin/AdminPortalPage.tsx",
+          "../../../src/services/cmsRepository.ts",
+          "../../../src/components/admin/CustomerEnquiriesPanel.tsx",
+          "../../../src/services/contactMessageRepository.ts",
+          "../../../src/utils/whatsapp.ts",
+          "../../../src/components/admin/AdminOrders.tsx",
+          "../../../src/utils/orderReporting.ts",
+          "../../../src/utils/paymentState.ts",
+          "../../../server/payments/provider.ts",
+          "../../../api/orders/create.ts",
+          "../../../src/components/admin/AdminOrders.tsx",
+          "../../../server/orders/fulfil.ts",
+          "../../../src/services/commerceRepository.ts",
+          "../../../src/components/admin/AdminOrders.tsx",
+          "../../../src/utils/orderReporting.ts",
+          "../../../src/components/admin/AdminCancellationPanel.tsx",
+          "../../../src/utils/cancellationPolicy.ts",
+          "../../../server/orders/cancellation.ts",
+          "../../../src/components/common/CancellationStatus.tsx",
+          "../../../src/components/admin/AdminRefundSettings.tsx",
+          "../../../src/components/admin/RefundConfirmationDialog.tsx",
+          "../../../server/orders/refundSettings.ts",
+          "../../../server/orders/refundPolicy.ts",
+          "../../../src/components/admin/AdminRefundActions.tsx",
+          "../../../server/orders/cancellation.ts",
+          "../../../src/services/refundManagementClient.ts",
+          "../../../src/components/admin/AdminRefundActions.tsx",
+          "../../../server/orders/cancellation.ts",
+          "../../../server/payments/provider.ts",
+          "../../../src/components/common/CancellationStatus.tsx",
+          "../../../src/components/admin/AdminRefundActions.tsx",
+          "../../../server/orders/cancellation.ts",
+          "../../../api/payments/reconcile.ts",
+          "../../../src/components/admin/AdminPortalPage.tsx",
+          "../../../src/utils/inventoryData.ts",
+          "../../../src/components/admin/AdminPortalPage.tsx",
+          "../../../src/utils/checkoutTotals.ts",
+          "../../../server/payments/checkout.ts",
+          "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf#page=17",
+          "AB%20Collections%20%E2%80%94%20Service%20Access%20%26%20Ownership%20Handover.pdf"
+        ],
+        "text_characters": 66029,
+        "source_blocks": 566,
+        "blocks_not_contiguous": 0,
+        "pending_source": 10,
+        "pending_pdf": 11,
+        "page_details": [
+          {
+            "page": 1,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 1167
+          },
+          {
+            "page": 2,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 789
+          },
+          {
+            "page": 3,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 1411
+          },
+          {
+            "page": 4,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2548
+          },
+          {
+            "page": 5,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 918
+          },
+          {
+            "page": 6,
+            "size_points": [
+              1191.1199951171875,
+              841.9199829101562
+            ],
+            "text_characters": 281
+          },
+          {
+            "page": 7,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 1694
+          },
+          {
+            "page": 8,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 784
+          },
+          {
+            "page": 9,
+            "size_points": [
+              1191.1199951171875,
+              841.9199829101562
+            ],
+            "text_characters": 337
+          },
+          {
+            "page": 10,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2634
+          },
+          {
+            "page": 11,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 1730
+          },
+          {
+            "page": 12,
+            "size_points": [
+              1191.1199951171875,
+              841.9199829101562
+            ],
+            "text_characters": 302
+          },
+          {
+            "page": 13,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2998
+          },
+          {
+            "page": 14,
+            "size_points": [
+              1191.1199951171875,
+              841.9199829101562
+            ],
+            "text_characters": 288
+          },
+          {
+            "page": 15,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2965
+          },
+          {
+            "page": 16,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 1834
+          },
+          {
+            "page": 17,
+            "size_points": [
+              1191.1199951171875,
+              841.9199829101562
+            ],
+            "text_characters": 341
+          },
+          {
+            "page": 18,
+            "size_points": [
+              1191.1199951171875,
+              841.9199829101562
+            ],
+            "text_characters": 314
+          },
+          {
+            "page": 19,
+            "size_points": [
+              1191.1199951171875,
+              841.9199829101562
+            ],
+            "text_characters": 346
+          },
+          {
+            "page": 20,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 1714
+          },
+          {
+            "page": 21,
+            "size_points": [
+              1191.1199951171875,
+              841.9199829101562
+            ],
+            "text_characters": 432
+          },
+          {
+            "page": 22,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 3075
+          },
+          {
+            "page": 23,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 1093
+          },
+          {
+            "page": 24,
+            "size_points": [
+              1191.1199951171875,
+              841.9199829101562
+            ],
+            "text_characters": 327
+          },
+          {
+            "page": 25,
+            "size_points": [
+              1191.1199951171875,
+              841.9199829101562
+            ],
+            "text_characters": 296
+          },
+          {
+            "page": 26,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2305
+          },
+          {
+            "page": 27,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2738
+          },
+          {
+            "page": 28,
+            "size_points": [
+              1191.1199951171875,
+              841.9199829101562
+            ],
+            "text_characters": 334
+          },
+          {
+            "page": 29,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 1802
+          },
+          {
+            "page": 30,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2409
+          },
+          {
+            "page": 31,
+            "size_points": [
+              1191.1199951171875,
+              841.9199829101562
+            ],
+            "text_characters": 352
+          },
+          {
+            "page": 32,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2990
+          },
+          {
+            "page": 33,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 950
+          },
+          {
+            "page": 34,
+            "size_points": [
+              1191.1199951171875,
+              841.9199829101562
+            ],
+            "text_characters": 397
+          },
+          {
+            "page": 35,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 1822
+          },
+          {
+            "page": 36,
+            "size_points": [
+              1191.1199951171875,
+              841.9199829101562
+            ],
+            "text_characters": 457
+          },
+          {
+            "page": 37,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 3047
+          },
+          {
+            "page": 38,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2511
+          },
+          {
+            "page": 39,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 601
+          },
+          {
+            "page": 40,
+            "size_points": [
+              1191.1199951171875,
+              841.9199829101562
+            ],
+            "text_characters": 457
+          },
+          {
+            "page": 41,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2167
+          },
+          {
+            "page": 42,
+            "size_points": [
+              1191.1199951171875,
+              841.9199829101562
+            ],
+            "text_characters": 442
+          },
+          {
+            "page": 43,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2171
+          },
+          {
+            "page": 44,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2565
+          },
+          {
+            "page": 45,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 1939
+          },
+          {
+            "page": 46,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 791
+          },
+          {
+            "page": 47,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2118
+          }
+        ],
+        "version": "1.2"
+      },
+      "SERVICE-OWNERSHIP-HANDOVER": {
+        "key": "SERVICE-OWNERSHIP-HANDOVER",
+        "filename": "AB Collections \u2014 Service Access & Ownership Handover.pdf",
+        "pages": 22,
+        "bytes": 504221,
+        "sha256": "c0b1c4874b430665ca08087e96dec9ad0cb568a7abdeea840c364d4c23741971",
+        "internal_links": 16,
+        "uri_links": [
+          "https://github.com/boutiquemiyapur/boutique",
+          "AB%20Collections%20%E2%80%94%20Admin%20User%20Guide.pdf",
+          "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf",
+          "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf",
+          "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf",
+          "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf#page=4",
+          "../../../vercel.json",
+          "../../../api",
+          "../../../src/firebase/config.ts",
+          "../../../server/payments/environment.ts",
+          "../../../server/payments/environment.ts",
+          "../../../server/payments/provider.ts",
+          "../../../server/payments/service.ts",
+          "../../../server/payments/service.ts",
+          "../../../src/services/mediaUploadService.ts",
+          "../../../api/cloudinary/sign.ts",
+          "../../../src/config/brand.tsx",
+          "../../../src/config/seo.ts",
+          "../../../api/payments/reconcile.ts",
+          "../../../vercel.json",
+          "../../../package.json",
+          "../../../.gitignore",
+          "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf#page=6",
+          "../../../vercel.json",
+          "../../../scripts/check-vercel-function-budget.mjs",
+          "../../../vite.config.ts",
+          "../../../api/payments/reconcile.ts",
+          "../../../src/firebase/auth.ts",
+          "../../../server/payments/http.ts",
+          "../../../firestore.rules",
+          "../../../firestore.indexes.json",
+          "../../../firebase.json",
+          "../../../scripts/set-admin-claim.mjs",
+          "../../../api/orders/create.ts",
+          "../../../server/payments/provider.ts",
+          "../../../api/payments/webhook.ts",
+          "../../../server/orders/refundSettings.ts",
+          "../../../server/orders/cancellation.ts",
+          "../../../api/payments/reconcile.ts",
+          "../../../api/cloudinary/sign.ts",
+          "../../../src/services/mediaUploadService.ts",
+          "../../../src/services/cmsRepository.ts",
+          "../../../src/config/brand.tsx",
+          "../../../src/config/seo.ts",
+          "../../../index.html",
+          "../../../api/payments/reconcile.ts",
+          "../../../vercel.json",
+          "../../../src/components/admin/CustomerEnquiriesPanel.tsx",
+          "../../../src/utils/whatsapp.ts",
+          "../../../src/components/pages/ContactConciergePage.tsx",
+          "../../../src/firebase/auth.ts",
+          "../../../src/components/home/StorefrontHomePage.tsx",
+          "../../../index.html",
+          "../../../src/components/auth/AuthPage.tsx",
+          "../../../src/services/paymentClient.ts",
+          "../../../src/components/admin/AdminOrders.tsx",
+          "../../../package.json",
+          "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf#page=27",
+          "../../../server/payments/environment.ts",
+          "../../../vite.config.ts",
+          "../../../src/utils/orderReporting.ts",
+          "../../../server/payments/service.ts",
+          "../../../firestore.indexes.json",
+          "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf#page=20",
+          "../../../src/components/admin/AdminRefundSettings.tsx",
+          "../../../server/payments/environment.ts",
+          "../../../server/orders/cancellation.ts",
+          "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf",
+          "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf",
+          "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf",
+          "AB%20Collections%20%E2%80%94%20Admin%20User%20Guide.pdf",
+          "../../planning/DOCUMENTATION-PLAN.md"
+        ],
+        "text_characters": 36797,
+        "source_blocks": 378,
+        "blocks_not_contiguous": 0,
+        "pending_source": 112,
+        "pending_pdf": 113,
+        "page_details": [
+          {
+            "page": 1,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 1100
+          },
+          {
+            "page": 2,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 682
+          },
+          {
+            "page": 3,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 558
+          },
+          {
+            "page": 4,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 1947
+          },
+          {
+            "page": 5,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2263
+          },
+          {
+            "page": 6,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 513
+          },
+          {
+            "page": 7,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 1774
+          },
+          {
+            "page": 8,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2017
+          },
+          {
+            "page": 9,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2498
+          },
+          {
+            "page": 10,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2398
+          },
+          {
+            "page": 11,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 1668
+          },
+          {
+            "page": 12,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 1993
+          },
+          {
+            "page": 13,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 1755
+          },
+          {
+            "page": 14,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2357
+          },
+          {
+            "page": 15,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2318
+          },
+          {
+            "page": 16,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 1114
+          },
+          {
+            "page": 17,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2356
+          },
+          {
+            "page": 18,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 1415
+          },
+          {
+            "page": 19,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2206
+          },
+          {
+            "page": 20,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 2078
+          },
+          {
+            "page": 21,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 504
+          },
+          {
+            "page": 22,
+            "size_points": [
+              594.9599609375,
+              841.9199829101562
+            ],
+            "text_characters": 1262
+          }
+        ],
+        "path": "docs/releases/final/AB Collections \u2014 Service Access & Ownership Handover.pdf",
+        "rendered_pages": [
+          {
+            "page": 1,
+            "sha256": "7caa1b35f83ab8a957eb120d301ae91a7c772ad652728f910bc0294a88b30b19"
+          },
+          {
+            "page": 2,
+            "sha256": "19cd3cec8d8e3122b643586bd5e366b22d415600a61a96b406cca1f9efb5b77b"
+          },
+          {
+            "page": 3,
+            "sha256": "a2f7581e22f64cfce46870cd866216a6d5fa47d99fdc36a8088486561a4c0391"
+          },
+          {
+            "page": 4,
+            "sha256": "2f0e1f45662d105d88d12e12cbed0b71939e5cddb4cf444491a72303e5f8e08a"
+          },
+          {
+            "page": 5,
+            "sha256": "dd0183dfb4210ebce4fa58c6e91b02b61425a08d13c3a44d956e9af37ff3bf02"
+          },
+          {
+            "page": 6,
+            "sha256": "4ec4575c5c7ea3559f439fc1c5ac6969ab578c544ce58822c640302817780229"
+          },
+          {
+            "page": 7,
+            "sha256": "aafaf6d758a0711585534fe290982d664e3245c0dd1f776144ac7559fc796bfb"
+          },
+          {
+            "page": 8,
+            "sha256": "bf4349c7c31da4e839a7c530442918b6a6f722653d106816637faee6112e0f88"
+          },
+          {
+            "page": 9,
+            "sha256": "6e99998212820db92fd5591b1ca98004ddabaef157fd2dce39cb9e21b02001ce"
+          },
+          {
+            "page": 10,
+            "sha256": "4ea74719317f3a65223bff67987cdc1af9f30f3782d33b14b6812a41aa529bca"
+          },
+          {
+            "page": 11,
+            "sha256": "cb6837355cd8e0b8fcc550342aad8bbf0690225ab31629271e0bc3327331172f"
+          },
+          {
+            "page": 12,
+            "sha256": "785bc85976fcefd0e7a54f871d1edb7cd45b008ebf3cf73156a4c5f1684172f0"
+          },
+          {
+            "page": 13,
+            "sha256": "91d899b076a4cef82cd2b16890cbb572567460c9467a11c5c78be67a9453c8a9"
+          },
+          {
+            "page": 14,
+            "sha256": "087c998780081a076670a0eab00a87d72f89cb4cabdb060a0e4f3c2cb7d49a83"
+          },
+          {
+            "page": 15,
+            "sha256": "94f00b595ca60164a92ea1d02b1309bad535c81ca3e4a05bb502b32cee1d9b23"
+          },
+          {
+            "page": 16,
+            "sha256": "42fd18e563c853d28402e259cba4086e30fa1e5f9454f0fb34c4b94f31559259"
+          },
+          {
+            "page": 17,
+            "sha256": "ef62dd77a583a63df46391df2c700c15ecb822eb3598d2c591f578a6c9483037"
+          },
+          {
+            "page": 18,
+            "sha256": "da38c2d4d8df4c5308d4dcd4179dd4ad8e6405014292a02d69e6ad343696b035"
+          },
+          {
+            "page": 19,
+            "sha256": "152ec690a6a07de8f2a4be93db49542b86b8667ea2f74a8b303560cab5ac3692"
+          },
+          {
+            "page": 20,
+            "sha256": "f2874a877389e1da7fe318dbac45278fa8663b8ba83fd5af02a940e244d86746"
+          },
+          {
+            "page": 21,
+            "sha256": "f42b4d8bb31cb6947a5eb184618fedbd49a29d11db8c45416b7cfcbf0c33e8c5"
+          },
+          {
+            "page": 22,
+            "sha256": "a2289b1851839a45758684c9c90246cbbbf53e8e900529f7fa8e0413c83e7ff7"
+          }
+        ]
+      }
+    },
+    "pdf_links": {
+      "uri_annotations": 539,
+      "cross_pdf_links": 27,
+      "http_targets": [
+        "https://github.com/boutiquemiyapur/boutique"
+      ],
+      "errors": [],
+      "verification_scope": "Admin v1.2 checked in current task; unchanged companion results retained from v1.1"
+    },
+    "visual_review": {
+      "pages_reviewed": 141,
+      "method": "47 Admin v1.2 pages reviewed in current task; 94 unchanged companion pages retain prior v1.1 review",
+      "observed_clipping_or_overlap": false
+    }
+  },
+  "owner_admin_pdf_sync": {
+    "date": "2026-11-05",
+    "pdf_versions": {
+      "ADMIN-USER-GUIDE": "1.3",
+      "SERVICE-OWNERSHIP-HANDOVER": "1.2"
+    },
+    "qa_record": "OWNER-ADMIN-PDF-SYNC-QA.json",
+    "source_and_pdf_synchronized": true,
+    "other_two_pdfs_unchanged": true,
+    "backup_and_recovery_responsibility": "Not yet decided",
+    "record_scope": "Historical record before Ownership v1.3 scope clarification; backup wording superseded by ownership_scope_update."
+  },
+  "publication_history_before_ownership_scope_v1_3": {
+    "ownership_pdf": {
+      "key": "SERVICE-OWNERSHIP-HANDOVER",
+      "filename": "AB Collections \u2014 Service Access & Ownership Handover.pdf",
+      "pages": 23,
+      "bytes": 533418,
+      "sha256": "40bb333ee684bc15fe20824235369e2bcf2610aaadbf1388c2c53d79401d1ea0",
+      "internal_links": 17,
+      "uri_links": [
+        "https://github.com/boutiquemiyapur/boutique",
+        "AB%20Collections%20%E2%80%94%20Admin%20User%20Guide.pdf",
+        "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf",
+        "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf",
+        "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf",
+        "../../planning/publishing/OWNER-VERIFICATION-CHECKLIST.md#owner-confirmed-facts",
+        "../../planning/publishing/OWNER-VERIFICATION-CHECKLIST.md#owner-confirmed-facts",
+        "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf#page=4",
+        "../../../vercel.json",
+        "../../../api",
+        "../../../src/firebase/config.ts",
+        "../../../server/payments/environment.ts",
+        "../../../server/payments/environment.ts",
+        "../../../server/payments/provider.ts",
+        "../../../server/payments/service.ts",
+        "../../../server/payments/service.ts",
+        "../../../src/services/mediaUploadService.ts",
+        "../../../api/cloudinary/sign.ts",
+        "../../../api/payments/reconcile.ts",
+        "../../../vercel.json",
+        "../../../package.json",
+        "../../../.gitignore",
+        "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf#page=6",
+        "../../../vercel.json",
+        "../../../scripts/check-vercel-function-budget.mjs",
+        "../../../vite.config.ts",
+        "../../../api/payments/reconcile.ts",
+        "../../../src/firebase/auth.ts",
+        "../../../server/payments/http.ts",
+        "../../../firestore.rules",
+        "../../../firestore.indexes.json",
+        "../../../firebase.json",
+        "../../../scripts/set-admin-claim.mjs",
+        "../../../api/orders/create.ts",
+        "../../../server/payments/provider.ts",
+        "../../../api/payments/webhook.ts",
+        "../../../server/orders/refundSettings.ts",
+        "../../../server/orders/cancellation.ts",
+        "../../../api/payments/reconcile.ts",
+        "../../../api/cloudinary/sign.ts",
+        "../../../src/services/mediaUploadService.ts",
+        "../../../src/services/cmsRepository.ts",
+        "../../../src/config/brand.tsx",
+        "../../../src/config/seo.ts",
+        "../../../index.html",
+        "../../../api/payments/reconcile.ts",
+        "../../../vercel.json",
+        "../../../src/components/admin/CustomerEnquiriesPanel.tsx",
+        "../../../src/utils/whatsapp.ts",
+        "../../../src/components/pages/ContactConciergePage.tsx",
+        "../../../src/firebase/auth.ts",
+        "../../../src/components/home/StorefrontHomePage.tsx",
+        "../../../index.html",
+        "../../../src/components/auth/AuthPage.tsx",
+        "../../../src/services/paymentClient.ts",
+        "../../../src/components/admin/AdminOrders.tsx",
+        "../../../package.json",
+        "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf#page=27",
+        "../../../server/payments/environment.ts",
+        "../../../vite.config.ts",
+        "../../../src/utils/orderReporting.ts",
+        "../../../server/payments/service.ts",
+        "../../../firestore.indexes.json",
+        "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf#page=20",
+        "../../../src/components/admin/AdminRefundSettings.tsx",
+        "../../../server/payments/environment.ts",
+        "../../../server/orders/cancellation.ts",
+        "AB%20Collections%20%E2%80%94%20Technical%20Architecture%20%26%20Reference.pdf",
+        "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf",
+        "AB%20Collections%20%E2%80%94%20Developer%20Setup%20%26%20Operations.pdf",
+        "AB%20Collections%20%E2%80%94%20Admin%20User%20Guide.pdf",
+        "../../planning/DOCUMENTATION-PLAN.md"
+      ],
+      "text_characters": 42165,
+      "source_blocks": 384,
+      "blocks_not_contiguous": 0,
+      "pending_source": 99,
+      "pending_pdf": 100,
+      "page_details": [
+        {
+          "page": 1,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1281
+        },
+        {
+          "page": 2,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 706
+        },
+        {
+          "page": 3,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 648
+        },
+        {
+          "page": 4,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1236
+        },
+        {
+          "page": 5,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2092
+        },
+        {
+          "page": 6,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2458
+        },
+        {
+          "page": 7,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2138
+        },
+        {
+          "page": 8,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1820
+        },
+        {
+          "page": 9,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2081
+        },
+        {
+          "page": 10,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2544
+        },
+        {
+          "page": 11,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2436
+        },
+        {
+          "page": 12,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1728
+        },
+        {
+          "page": 13,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1990
+        },
+        {
+          "page": 14,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1749
+        },
+        {
+          "page": 15,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2473
+        },
+        {
+          "page": 16,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2690
+        },
+        {
+          "page": 17,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 607
+        },
+        {
+          "page": 18,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2368
+        },
+        {
+          "page": 19,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2020
+        },
+        {
+          "page": 20,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2200
+        },
+        {
+          "page": 21,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 2265
+        },
+        {
+          "page": 22,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1074
+        },
+        {
+          "page": 23,
+          "size_points": [
+            594.9599609375,
+            841.9199829101562
+          ],
+          "text_characters": 1539
+        }
+      ],
+      "version": "1.2"
+    },
+    "pdf_links": {
+      "uri_annotations": 540,
+      "cross_pdf_links": 27,
+      "http_targets": [
+        "https://github.com/boutiquemiyapur/boutique"
+      ],
+      "errors": [],
+      "current_http_checks": [
+        {
+          "url": "https://github.com/boutiquemiyapur/boutique",
+          "status": 200,
+          "result": "reachable without authentication"
+        }
+      ],
+      "verification_scope": "70 Admin/Ownership pages checked now; unchanged Technical/Developer retain their previous checks"
+    },
+    "visual_review": {
+      "pages_reviewed": 142,
+      "method": "70 synchronized Admin/Ownership pages reviewed now; 72 unchanged Technical/Developer pages retain previous review",
+      "observed_clipping_or_overlap": false
+    }
+  },
+  "ownership_scope_update": {
+    "date": "2026-11-05",
+    "evidence_class": "Owner instruction in conversation",
+    "scope_statement": "Not included in the current project scope. The client has not requested or agreed to a backup and recovery service. This can be considered separately if required in the future.",
+    "ownership_pdf_version": "1.3",
+    "qa_record": "OWNERSHIP-v1.3-QA.json",
+    "other_three_pdfs_unchanged": true,
+    "admin_older_scope_wording_preserved_and_superseded": true,
+    "checklist_status_counts": {
+      "CONFIRMED": 7,
+      "PARTIALLY CONFIRMED": 35,
+      "ACTION REQUIRED": 100,
+      "OUT OF SCOPE": 9
+    }
+  }
+}

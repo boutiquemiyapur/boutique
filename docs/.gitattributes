@@ -1,0 +1,4 @@
+# Preserve release evidence hashes exactly across Windows and Unix checkouts.
+# Git still detects readable text for diffs; only newline conversion is disabled.
+* -text
+* whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

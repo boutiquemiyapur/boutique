@@ -1,0 +1,702 @@
+[
+  {
+    "id": "S01",
+    "original": "docs/screenshots/admin/S01-admin-access-guard-desktop.png",
+    "published": "docs/screenshots/admin/published-v1.2/S01-admin-v1.2.png",
+    "chapter": 1,
+    "title": "Protected admin access",
+    "caption": "The signed-out access guard and Sign in button. The login form is not pictured.",
+    "size": [
+      1920,
+      1080
+    ],
+    "redacted": false,
+    "mask_bounds_exclusive": [],
+    "original_sha256": "ee1b87bcfa99575de256bc76ba71d3d8be3c176eff800ca73f2183bcedaa3902",
+    "published_sha256": "231565c3e756986eb7dbd5bcb50edcec8c1ed46e4feb4c9f0cdba4310d44b764"
+  },
+  {
+    "id": "S02",
+    "original": "docs/screenshots/admin/S02 \u2014 Admin Dashboard.png",
+    "published": "docs/screenshots/admin/published-v1.2/S02-admin-v1.2.png",
+    "chapter": 2,
+    "title": "Dashboard and navigation",
+    "caption": "Desktop dashboard and sidebar. Customer/order details and business financial metrics are redacted; mobile navigation is not pictured.",
+    "size": [
+      1920,
+      1080
+    ],
+    "redacted": true,
+    "mask_bounds_exclusive": [
+      [
+        385,
+        386,
+        465,
+        429
+      ],
+      [
+        765,
+        386,
+        845,
+        429
+      ],
+      [
+        1143,
+        386,
+        1223,
+        429
+      ],
+      [
+        1520,
+        386,
+        1600,
+        429
+      ],
+      [
+        385,
+        517,
+        465,
+        560
+      ],
+      [
+        765,
+        517,
+        845,
+        560
+      ],
+      [
+        1143,
+        517,
+        1303,
+        560
+      ],
+      [
+        1520,
+        517,
+        1600,
+        560
+      ],
+      [
+        385,
+        648,
+        465,
+        691
+      ],
+      [
+        392,
+        838,
+        685,
+        881
+      ],
+      [
+        392,
+        909,
+        685,
+        952
+      ],
+      [
+        392,
+        980,
+        685,
+        1023
+      ],
+      [
+        392,
+        1051,
+        685,
+        1080
+      ],
+      [
+        958,
+        838,
+        1022,
+        861
+      ],
+      [
+        958,
+        909,
+        1022,
+        932
+      ],
+      [
+        958,
+        980,
+        1022,
+        1003
+      ],
+      [
+        958,
+        1051,
+        1022,
+        1074
+      ]
+    ],
+    "original_sha256": "1ec24d6e537a52ac81502075f79fbf91115e16b528b5039472c61f93f265c494",
+    "published_sha256": "21b58a71f5f4060d242800a7c7028fb691c44a6032379a2d05f170ef89ff1ea5"
+  },
+  {
+    "id": "S03",
+    "original": "docs/screenshots/admin/S03-products-table-desktop.png",
+    "published": "docs/screenshots/admin/published-v1.2/S03-admin-v1.2.png",
+    "chapter": 3,
+    "title": "Products table",
+    "caption": "Catalog rows and Add product, Edit, Disable and Archive controls. The Add/Edit forms are not pictured here.",
+    "size": [
+      1920,
+      1080
+    ],
+    "redacted": false,
+    "mask_bounds_exclusive": [],
+    "original_sha256": "25b01654e90135db62f6c4da2c9f43e12b26374d75217d708604d9e19f08ad9c",
+    "published_sha256": "10fa58f98de0de6ee125503648c21158460b305b6485fe000bad8180bd376b25"
+  },
+  {
+    "id": "S04",
+    "original": "docs/screenshots/admin/S04-pricing-selling-mode-desktop.png",
+    "published": "docs/screenshots/admin/published-v1.2/S04-admin-v1.2.png",
+    "chapter": 5,
+    "title": "Selling-price calculation mode",
+    "caption": "Product pricing editor with selling-price mode, optional MRP, discount and computed summary. Discount-driven mode is not pictured.",
+    "size": [
+      1920,
+      1080
+    ],
+    "redacted": false,
+    "mask_bounds_exclusive": [],
+    "original_sha256": "76ac7baca129829803488c212a6db10aa4cca513d555b44d8a75230027e88f81",
+    "published_sha256": "349a96c5e76c1ffa1efd5eb180e23128afec6f32317038cee44574bb514c95f3"
+  },
+  {
+    "id": "S05",
+    "original": "docs/screenshots/admin/S05-product-options-desktop.png",
+    "published": "docs/screenshots/admin/published-v1.2/S05-admin-v1.2.png",
+    "chapter": 5,
+    "title": "Product options",
+    "caption": "Saved size/color controls and the unconfigured variant-inventory section. A configured variant matrix is not pictured.",
+    "size": [
+      1920,
+      1080
+    ],
+    "redacted": false,
+    "mask_bounds_exclusive": [],
+    "original_sha256": "39b9728fac3658a5c2a298e4cde770c8438b5ecbf08fd4282d1240509f94501c",
+    "published_sha256": "bd2167b2bb720a80d8b57f2e06be55713717708b94a941b5b0dc08ec7616d739"
+  },
+  {
+    "id": "S06",
+    "original": "docs/screenshots/admin/S06-inventory.png",
+    "published": "docs/screenshots/admin/published-v1.2/S06-admin-v1.2.png",
+    "chapter": 5,
+    "title": "Shared-stock inventory editor",
+    "caption": "Available units and Save changes, Save & next, Discard and Back to inventory controls. Variant and stale-version views are not pictured.",
+    "size": [
+      1920,
+      1080
+    ],
+    "redacted": false,
+    "mask_bounds_exclusive": [],
+    "original_sha256": "94dc1f49f718034008740bdb436c45f476dc17120ead732b0e01ccf113664148",
+    "published_sha256": "9947107ca1ca8de33beb03b04729fb42cd53b5f60883cf78c9675b113c251e2e"
+  },
+  {
+    "id": "S07",
+    "original": "docs/screenshots/admin/S07-categories.png",
+    "published": "docs/screenshots/admin/published-v1.2/S07-admin-v1.2.png",
+    "chapter": 4,
+    "title": "Category management",
+    "caption": "Category table and Add category form. The public Shop by Collection row is not pictured.",
+    "size": [
+      1920,
+      1080
+    ],
+    "redacted": false,
+    "mask_bounds_exclusive": [],
+    "original_sha256": "d1e0e2f8d3ecb9711d81e74e4e9d3e3dc8e5ca3290c8f02541f2f7802b92e0c7",
+    "published_sha256": "851faa73c4c5d8dadf943e3bf17ff55ccdf63838178ec24e311966be9f3736fc"
+  },
+  {
+    "id": "S08",
+    "original": "docs/screenshots/admin/S08-media.png",
+    "published": "docs/screenshots/admin/published-v1.2/S08-admin-v1.2.png",
+    "chapter": 6,
+    "title": "Media preview and completed upload notice",
+    "caption": "Existing brand-logo preview in a product editor with Replace/Remove controls and a completed-upload notice. This is not a product photograph or proof of a saved product; progress/error states are not pictured.",
+    "size": [
+      1920,
+      1080
+    ],
+    "redacted": false,
+    "mask_bounds_exclusive": [],
+    "original_sha256": "c2c2473437583dcd6e6b1a1d48c845f6652dd3d67f5add626e2fa2c8b0830bda",
+    "published_sha256": "9601607a96a519a5c4146d39785d56ef083a20473598a2b28978da589dceaa2d"
+  },
+  {
+    "id": "S09",
+    "original": "docs/screenshots/admin/S09-banners.png",
+    "published": "docs/screenshots/admin/published-v1.2/S09-admin-v1.2.png",
+    "chapter": 7,
+    "title": "Banner management",
+    "caption": "Banner list with desktop/mobile thumbnails and Edit/Delete controls. Banner editor fields and storefront slides are not pictured.",
+    "size": [
+      1920,
+      1080
+    ],
+    "redacted": false,
+    "mask_bounds_exclusive": [],
+    "original_sha256": "68ce2f14283cc4a6863753997ac8dd28f6b9e0c5e4906d1c317a3c3f256921f2",
+    "published_sha256": "97d30db30a49cd717a0676cb5d4afaf8cf7870119061e7d204967e6299d2a868"
+  },
+  {
+    "id": "S10",
+    "original": "docs/screenshots/admin/S10-website-content.png",
+    "published": "docs/screenshots/admin/published-v1.2/S10-admin-v1.2.png",
+    "chapter": 7,
+    "title": "Storefront copy editor",
+    "caption": "Website Content text fields. Lower save controls, About and Contact editors are not pictured.",
+    "size": [
+      1920,
+      1080
+    ],
+    "redacted": false,
+    "mask_bounds_exclusive": [],
+    "original_sha256": "a4d4ceb7650b6e0a3453bb1b948d610fadb65d1dc71e8cd9638e513aedd44697",
+    "published_sha256": "96a925718146877fa4779dcdc1c52219ffbd4d0e8a82aa5287c0a8abdd05aa7c"
+  },
+  {
+    "id": "S11",
+    "original": "docs/screenshots/admin/S11-campaigns.png",
+    "published": "docs/screenshots/admin/published-v1.2/S11-admin-v1.2.png",
+    "chapter": 8,
+    "title": "Sale campaign management",
+    "caption": "Paused/archived campaign rows and available actions. Draft membership, opened preview and scheduled/active rows are not pictured.",
+    "size": [
+      1920,
+      1080
+    ],
+    "redacted": false,
+    "mask_bounds_exclusive": [],
+    "original_sha256": "d26b35c542b7bae7e92f8729de435fa8bea1b6dffc272b89ca0bed8618a35af4",
+    "published_sha256": "f32fdfebfafe5d707d8aad22781a9f08aa777ec889106c4634ba22eec5400690"
+  },
+  {
+    "id": "S12",
+    "original": "docs/screenshots/admin/S12-customers-enquiries.png",
+    "published": "docs/screenshots/admin/published-v1.2/S12-admin-v1.2.png",
+    "chapter": 10,
+    "title": "Customer enquiries",
+    "caption": "Enquiry search, status filter and View controls. Identity, message text and timestamps are redacted; Customers and enquiry-detail views are not pictured.",
+    "size": [
+      1920,
+      1080
+    ],
+    "redacted": true,
+    "mask_bounds_exclusive": [
+      [
+        387,
+        298,
+        690,
+        345
+      ],
+      [
+        387,
+        386,
+        690,
+        433
+      ],
+      [
+        1015,
+        302,
+        1255,
+        337
+      ],
+      [
+        1015,
+        389,
+        1255,
+        424
+      ],
+      [
+        1517,
+        305,
+        1689,
+        335
+      ],
+      [
+        1517,
+        392,
+        1689,
+        422
+      ]
+    ],
+    "original_sha256": "be0501c9c50db0b765ace7122f3695ed5135d4f581ff71300c7d5845a293e1b0",
+    "published_sha256": "bbfcb490e9a4925fc8f89e289d91edf2cab723226f4b7f65785ddd6e746162ac"
+  },
+  {
+    "id": "S13",
+    "original": "docs/screenshots/admin/S13-orders.png",
+    "published": "docs/screenshots/admin/published-v1.2/S13-admin-v1.2.png",
+    "chapter": 11,
+    "title": "Orders list and payment filter",
+    "caption": "Collapsed order rows, search, payment filter and Export visible orders. Customer/order details and amounts are redacted. Expanded fulfilment options are not pictured; no export was run.",
+    "size": [
+      1920,
+      1080
+    ],
+    "redacted": true,
+    "mask_bounds_exclusive": [
+      [
+        394,
+        353,
+        415,
+        378
+      ],
+      [
+        413,
+        412,
+        733,
+        474
+      ],
+      [
+        791,
+        412,
+        1019,
+        474
+      ],
+      [
+        1170,
+        412,
+        1265,
+        474
+      ],
+      [
+        413,
+        520,
+        733,
+        582
+      ],
+      [
+        791,
+        520,
+        1019,
+        582
+      ],
+      [
+        1170,
+        520,
+        1265,
+        582
+      ],
+      [
+        413,
+        628,
+        733,
+        690
+      ],
+      [
+        791,
+        628,
+        1019,
+        690
+      ],
+      [
+        1170,
+        628,
+        1265,
+        690
+      ],
+      [
+        413,
+        736,
+        733,
+        798
+      ],
+      [
+        791,
+        736,
+        1019,
+        798
+      ],
+      [
+        1170,
+        736,
+        1265,
+        798
+      ],
+      [
+        413,
+        844,
+        733,
+        906
+      ],
+      [
+        791,
+        844,
+        1019,
+        906
+      ],
+      [
+        1170,
+        844,
+        1265,
+        906
+      ],
+      [
+        413,
+        952,
+        733,
+        1014
+      ],
+      [
+        791,
+        952,
+        1019,
+        1014
+      ],
+      [
+        1170,
+        952,
+        1265,
+        1014
+      ],
+      [
+        413,
+        1060,
+        733,
+        1080
+      ],
+      [
+        791,
+        1060,
+        1019,
+        1080
+      ],
+      [
+        1170,
+        1060,
+        1265,
+        1080
+      ]
+    ],
+    "original_sha256": "a7a96c30392a4c496a205e970071587aeaa1a80561889ba04bb95e29bf1e0fa4",
+    "published_sha256": "120942c106816da832f40b034e3931f7590085cf357ea949066ce9ca08c66791"
+  },
+  {
+    "id": "S14",
+    "original": "docs/screenshots/admin/S14-cancellations.png",
+    "published": "docs/screenshots/admin/published-v1.2/S14-admin-v1.2.png",
+    "chapter": 12,
+    "title": "Approved cancellation outcome",
+    "caption": "Existing Cancellation approved and PROCESSED display. Customer/order/item/refund details, sensitive free text and audit entries are redacted. Decision/quote controls are not pictured. The image does not certify provider settlement or bank credit.",
+    "size": [
+      1920,
+      1080
+    ],
+    "redacted": true,
+    "mask_bounds_exclusive": [
+      [
+        412,
+        42,
+        716,
+        98
+      ],
+      [
+        791,
+        42,
+        1020,
+        91
+      ],
+      [
+        1172,
+        50,
+        1220,
+        84
+      ],
+      [
+        483,
+        134,
+        861,
+        181
+      ],
+      [
+        430,
+        217,
+        678,
+        284
+      ],
+      [
+        1250,
+        337,
+        1276,
+        417
+      ],
+      [
+        1375,
+        301,
+        1577,
+        328
+      ],
+      [
+        1426,
+        381,
+        1480,
+        406
+      ],
+      [
+        1423,
+        430,
+        1503,
+        455
+      ],
+      [
+        1434,
+        456,
+        1630,
+        481
+      ],
+      [
+        1300,
+        707,
+        1811,
+        870
+      ],
+      [
+        1373,
+        1027,
+        1571,
+        1052
+      ]
+    ],
+    "original_sha256": "172bba2ddbb49179fae8764fdd390da66d6b6b09196e9a294e22e43188e64ae4",
+    "published_sha256": "610cce35fe8d3e7b46863e7fe0b422d260869c8019532b8ffd0443f0851c5277"
+  },
+  {
+    "id": "S15",
+    "original": "docs/screenshots/admin/S15-refunds.png",
+    "published": "docs/screenshots/admin/published-v1.2/S15-admin-v1.2.png",
+    "chapter": 13,
+    "title": "Refund awaiting enablement",
+    "caption": "Existing AWAITING ENABLEMENT notice and disabled Refund Now control. Customer/order/item details, amounts, free text and audit entries are redacted. Settings/history and confirmation dialogs are not pictured; no refund was performed for publication.",
+    "size": [
+      1920,
+      1080
+    ],
+    "redacted": true,
+    "mask_bounds_exclusive": [
+      [
+        412,
+        23,
+        731,
+        81
+      ],
+      [
+        791,
+        23,
+        1020,
+        81
+      ],
+      [
+        1172,
+        31,
+        1220,
+        64
+      ],
+      [
+        412,
+        130,
+        735,
+        185
+      ],
+      [
+        791,
+        130,
+        1020,
+        181
+      ],
+      [
+        1172,
+        138,
+        1220,
+        173
+      ],
+      [
+        483,
+        223,
+        861,
+        272
+      ],
+      [
+        430,
+        308,
+        678,
+        374
+      ],
+      [
+        1250,
+        428,
+        1276,
+        505
+      ],
+      [
+        1375,
+        391,
+        1575,
+        416
+      ],
+      [
+        1426,
+        471,
+        1480,
+        496
+      ],
+      [
+        1423,
+        521,
+        1503,
+        546
+      ],
+      [
+        1690,
+        731,
+        1753,
+        763
+      ],
+      [
+        1300,
+        794,
+        1796,
+        855
+      ],
+      [
+        1373,
+        1013,
+        1571,
+        1039
+      ]
+    ],
+    "original_sha256": "39951fa07821690444e8ac2fc3434556e2de5a671aa09cf9e0604b83ed45dd87",
+    "published_sha256": "da18b10e3714ee28b622b412949e465f9e748fa36186c908dfc64622cdcb8324"
+  },
+  {
+    "id": "S16",
+    "original": "docs/screenshots/admin/S16-store-settings.png",
+    "published": "docs/screenshots/admin/published-v1.2/S16-admin-v1.2.png",
+    "chapter": 14,
+    "title": "Store inventory and checkout settings",
+    "caption": "Low-stock threshold and checkout-charge controls, with the adjacent refund settings panel. The staff UID is redacted. The displayed refund setting is historical image evidence, not verified current Production configuration.",
+    "size": [
+      1920,
+      1080
+    ],
+    "redacted": true,
+    "mask_bounds_exclusive": [
+      [
+        722,
+        464,
+        980,
+        489
+      ]
+    ],
+    "original_sha256": "48e27a83adcfc7444ecb73e0d17f24563da9e10d562d8634270deb2d524d6b83",
+    "published_sha256": "f15c84a21746461d0252da2edf610e5077236bfa1ced06f0f42f605573eb394a"
+  }
+]

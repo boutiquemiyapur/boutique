@@ -1,0 +1,28 @@
+%% AB Collection by Aadya | v1.0 review draft | 2026-11-04 | 7a8109d
+%% Local source behavior, not verified Production deployment.
+%% Source: server/payments/errors.ts
+%% Source: server/payments/environment.ts
+%% Source: server/orders/cancellation.ts
+%% Source: scripts/payment-fixture.ts
+flowchart TD
+  ISSUE["Record safe error code SHA action time and environment"] --> FIN{"Financial uncertainty?"}
+  FIN -->|"Yes"| HOLD["Preserve intent order and audit; no blind retry or manual paid state"]
+  HOLD --> EVID["Approved provider evidence review and isolated reproduction"]
+  EVID --> REVIEW["Resolve mapping stock or refund review with authorization"]
+  FIN -->|"No"| CLASS{"Classify boundary"}
+  CLASS --> AUTH["Auth or permission denied"]
+  AUTH --> TOKEN["Check current UID refreshed claim project and exact rules request"]
+  CLASS --> IDX["Requires index or failed precondition"]
+  IDX --> QUERY["Inspect exact query and declared/deployed index parity"]
+  CLASS --> ENV["Environment mismatch"]
+  ENV --> PIN["Check scope presence and equality privately; no value dumps"]
+  CLASS --> UI["UI route or media failure"]
+  UI --> FIXTURE["Reproduce with local fixture and validate back refresh or fallback"]
+  CLASS --> LOAD["Missing service.js in mixed tests"]
+  LOAD --> TSX["Use node --import tsx --test; do not generate app JS workaround"]
+  TOKEN --> CHECK["Run relevant isolated regression checks"]
+  QUERY --> CHECK
+  PIN --> CHECK
+  FIXTURE --> CHECK
+  TSX --> CHECK
+  CHECK --> REPORT["Record outcome limits and owner questions"]

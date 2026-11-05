@@ -1,0 +1,32 @@
+%% AB Collection by Aadya | v1.0 review draft | 2026-11-04 | 7a8109d
+%% Local source behavior, not verified Production deployment.
+%% Source: src/firebase/auth.ts
+%% Source: server/payments/http.ts
+%% Source: firestore.rules
+sequenceDiagram
+  participant U as User
+  participant B as Browser auth client
+  participant A as Firebase Auth
+  participant S as StoreProvider and App
+  participant V as Trusted API
+  participant D as Firestore
+  U->>B: Email/password sign-in
+  B->>A: Set persistence and sign in
+  A-->>B: User session
+  B->>A: Force fresh token and read claims
+  A-->>B: UID and admin claim
+  B-->>S: Session if still current UID
+  S->>S: Guard view and scope private listeners
+  Note over S: UI guard is not backend permission
+  B->>V: JSON action with bearer ID token
+  V->>A: Verify token with revocation check
+  A-->>V: Decoded UID and claims
+  V->>V: Validate owner or admin plus request
+  alt Authorized
+    V->>D: Privileged operation through Admin SDK
+    D-->>V: Result
+    V-->>B: Validated response
+  else Unauthorized
+    V-->>B: 401 or 403 without privileged action
+  end
+  Note over B,D: Direct browser Firestore operations remain subject to Security Rules

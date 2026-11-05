@@ -1,0 +1,35 @@
+%% AB Collection by Aadya | v1.0 review draft | 2026-11-04 | 7a8109d
+%% Local source behavior, not verified Production deployment.
+%% Source: firestore.rules
+%% Source: src/services/commerceRepository.ts
+%% Source: src/services/cmsRepository.ts
+%% Source: server/payments/service.ts
+%% Source: server/orders/refundSettings.ts
+%% Source: server/sales/campaigns.ts
+flowchart TD
+  USERS["users/{uid} - profile and role"] -->|"UID logical ownership"| CART["carts/{uid}"]
+  USERS --> WISH["wishlists/{uid}"]
+  USERS --> LEGACY["users/{uid}/orders/{id} - legacy COD"]
+  USERS -->|"customerId"| ORD["orders/{id} - canonical wrapped Order"]
+  PROD["products/{id} - data and inventoryVersion"] --> SKU["productSkus/{key} - uniqueness"]
+  CAT["categories/{id}"] -->|"Exact category name"| PROD
+  PROD -->|"Purchased snapshot; not live rewrite"| ORD
+  CONF["settings/admin and coupons/{code}"] -->|"Trusted totals"| ORD
+  ORD --> REQ["checkoutRequests/{id} - fingerprint and cart evidence"]
+  ORD --> ATT["paymentAttempts/{id} - provider mapping and queue"]
+  ORD --> RES["inventoryReservations/{id}"]
+  RES --> MOV["inventoryMovements/{id}"]
+  EVENTS["paymentEvents/{hash}"] -->|"Validated orderId"| ORD
+  ORD --> AUDIT["cancellationAudits/{id}"]
+  ORD --> REVIEW["refundReviews/{uuid}"]
+  CONTROL["refundSettings/control and history subcollection"] --> REVIEW
+  CAMP["saleCampaigns/{id}"] --> ASSIGN["products/{productId} subcollection"]
+  CAMP --> SLUG["saleCampaignSlugs/{slug}"]
+  CAMP --> PUB["saleCampaignControl/published"]
+  ASSIGN --> REVERSE["saleProductAssignments/{productId}"]
+  REVERSE --> PROD
+  CMS["banners siteContent about contact"]
+  ENQ["contactMessages/{id} - public create admin read"]
+  REV["reviews/{id} - public read constrained owner writes"]
+  RATE["paymentRateLimits/{hash} - server only"]
+  Note["Arrows are logical references, not enforced relational foreign keys. Financial ledgers and refund controls deny browser access."]

@@ -1,0 +1,20 @@
+%% AB Collection by Aadya | v1.0 review draft | 2026-11-04 | 7a8109d
+%% Local source behavior, not verified Production deployment.
+%% Source: server/payments/environment.ts
+%% Source: src/firebase/config.ts
+%% Source: firebase.payments.test.json
+flowchart TD
+  START["Choose intended environment before provisioning"] --> LOCAL["Unconfigured local Vite"]
+  START --> FIX["Synthetic fixture or demo emulator tests"]
+  START --> HOST["Enabled integration environment"]
+  LOCAL --> OFF["Firebase validation false; no silent Production fallback"]
+  FIX --> MOCK["Local adapters or Firestore demo-ab-payments"]
+  HOST --> SCOPE{"VERCEL_ENV"}
+  SCOPE -->|"preview or development; absent only for local test mode"| TEST["Test Firebase project and web key distinct from Production pins"]
+  SCOPE -->|"production"| LIVE["Production Firebase pins and live-mode provider keys"]
+  SCOPE -->|"unknown or invalid hosted scope"| FAIL["Fail closed"]
+  LIVE --> ENABLE["PAYMENTS_LIVE_ENABLED true required for payment operations"]
+  TEST --> MATCH["Browser and server selected project must match"]
+  ENABLE --> MATCH
+  MATCH --> SERVER["Validate service identity and reject emulator injection"]
+  SERVER --> VERIFY["Actual IAM mode ownership and delivery still require owner verification"]

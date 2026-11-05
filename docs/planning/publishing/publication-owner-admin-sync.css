@@ -1,0 +1,4 @@
+@import url("publication-admin-v1.2.css");
+/* Preserve the published checkbox design and show source-confirmed states. */
+input[type=checkbox]{position:relative}
+input[type=checkbox]:checked::after{content:"\2713";position:absolute;left:0;top:-1px;color:var(--wine);font:700 9pt/1 Arial,Helvetica,sans-serif}
