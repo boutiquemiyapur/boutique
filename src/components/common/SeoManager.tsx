@@ -1,6 +1,10 @@
 import { useEffect } from 'react';
 import { absoluteUrl, CATEGORY_PATHS, metadataForView, SEO } from '../../config/seo';
 import { useStore } from '../../context/StoreContext';
+import { createPageAnalytics } from '../../services/analytics';
+
+// The Vite production flag plus exact domain allowlist exclude dev and previews.
+let trackPage: ReturnType<typeof createPageAnalytics> | undefined;
 
 const setMeta = (key: string, value: string, property = false) => {
   const attribute = property ? 'property' : 'name';
@@ -68,6 +72,8 @@ export const SeoManager = () => {
       ] });
     }
     setStructuredData(graph);
+    trackPage ??= createPageAnalytics(window, document, import.meta.env.PROD);
+    trackPage(page.path);
   }, [cms.contact, categories, activeView, page.description, page.image, page.indexable, page.path, page.product, page.title, page.type]);
 
   return activeView === 'home' ? <h1 className="sr-only">AB Collection by Aadya women&apos;s boutique in Miyapur, Hyderabad</h1> : null;
