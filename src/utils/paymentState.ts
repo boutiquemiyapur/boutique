@@ -2,7 +2,7 @@ import { cancellationHold } from './cancellationPolicy.js';
 import type { Order } from '../types';
 
 export type PaymentOutcome =
-  | { kind: 'dismissed' | 'pending' | 'confirmed'; order: Order }
+  | { kind: 'dismissed' | 'pending' | 'confirmed' | 'cod-placed'; order: Order }
   | { kind: 'error'; order?: Order; message: string };
 
 // These are display checks on trusted API/Firestore records, never proof supplied
@@ -76,6 +76,10 @@ export function preferPaymentOrder(current: Order | undefined, incoming: Order):
 export function paymentPresentation(order: Order) {
   const state = (title: string, label: string, message: string, tone: 'neutral' | 'warning' | 'error' | 'success' = 'neutral') =>
     ({ title, label, message, tone, success: tone === 'success' });
+  if (historicalCod(order) && order.codOrderVersion === 1) {
+    if (order.orderStatus === 'Cancelled') return state('COD order cancelled', 'Cancelled / Unpaid', 'Your Cash on Delivery order was cancelled. No online payment was collected.');
+    return state('Cash on Delivery order placed', 'Pending Collection / Unpaid', 'Your order is recorded. Pay the total on delivery; no online payment has been collected.');
+  }
   if (historicalCod(order))
     return state('Order request received', 'Historical order', 'Your historical Cash on Delivery order is recorded.');
   if (order.paymentProvider !== 'razorpay' || order.paymentMethod !== 'razorpay')

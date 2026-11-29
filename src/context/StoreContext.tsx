@@ -5,6 +5,7 @@ import { cancellationApi } from '../services/cancellationClient';
 import { cartPurchaseIssue as cartCatalogIssue, displayableWishlist } from '../utils/shoppingState';
 import { preferPaymentOrder, requestedOrder, type PaymentOutcome } from '../utils/paymentState';
 import { checkoutBusinessRequest, prepareCartCheckout, paymentApi, openPayment, type CheckoutResponse, type PaymentProgress } from '../services/paymentClient';
+import { createCodOrder } from '../services/codClient';
 import React, { createContext, useContext, useState, useEffect, useRef, useMemo } from 'react';
 import {
   AppView,
@@ -810,9 +811,19 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       let prepared: CheckoutResponse | undefined;
       try {
         if (!firebaseUserId || !cart.length) throw new Error('Sign in and add products before paying.');
+        if (!['cod', 'razorpay'].includes(_paymentMethod)) throw new Error('Select a valid payment method.');
         const uid = firebaseUserId;
         onProgress?.('preparing');
         const request = await prepareCartCheckout(uid, checkoutBusinessRequest(cart, shippingAddress, appliedCoupon?.code || null), cartGeneration, authSession?.isAdmin ? [] : orders);
+        if (_paymentMethod === 'cod') {
+          const result = await createCodOrder(request, moneyPaise(cartTotalINR));
+          if (activePrivateUidRef.current !== uid) throw new Error('Sign in to the account that placed this order.');
+          const order = result.order;
+          if (!order || order.paymentMethod !== 'cod' || order.paymentProvider !== 'cod' || order.codOrderVersion !== 1 || order.paymentStatus !== 'Pending' || order.razorpayOrderId || order.razorpayPaymentId) throw new Error('COD order could not be confirmed. Check My Orders before retrying.');
+          setOrders(prev => [preferPaymentOrder(prev.find(item => item.id === order.id), order), ...prev.filter(item => item.id !== order.id)]);
+          setSelectedTrackingOrderId(order.id); setLastPlacedOrder(order);
+          return { kind: 'cod-placed', order };
+        }
         prepared = await paymentApi<CheckoutResponse>('create-order', request);
         const preparedOrder = prepared.order;
         if (activePrivateUidRef.current !== uid) throw new Error('Sign in to the account that started this payment.');

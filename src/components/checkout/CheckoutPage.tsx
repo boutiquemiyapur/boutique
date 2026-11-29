@@ -5,6 +5,8 @@ import { useNavigationScroll } from '../../hooks/useNavigationScroll';
 import { PrivateLoading } from '../common/Skeleton';
 import { checkoutFeedback } from '../../utils/paymentState';
 import { PaymentRecovery } from './PaymentRecovery';
+import { loadCodSettings } from '../../services/codClient';
+import { PaymentMethodSelector } from './PaymentMethodSelector';
 import { ProductImage } from '../common/ProductImage';
 import { variantSummary, productImages } from '../../utils/productData';
 import React, { useEffect, useState, useRef } from 'react';
@@ -78,7 +80,7 @@ export const CheckoutPage: React.FC = () => {
     if (isCustomerDataReady && customer.savedAddresses.length === 1) selectSavedAddress(customer.savedAddresses[0], 0);
   }, [isCustomerDataReady, customer.savedAddresses]);
 
-  const [paymentMethod] = useState<PaymentMethod>('razorpay');
+  const [paymentMethod, setPaymentMethod] = useState<PaymentMethod>('razorpay');
   const [isProcessingPayment, setIsProcessingPayment] = useState(false);
   const [paymentStage, setPaymentStage] = useState<PaymentStage>('idle');
   const mounted = useRef(true);
@@ -86,6 +88,21 @@ export const CheckoutPage: React.FC = () => {
   useEffect(() => { mounted.current = true; return () => { mounted.current = false; }; }, []);
   const [paymentOrderId, setPaymentOrderId] = useState<string | null>(null);
   const paymentOrder = orders.find(order => order.id === paymentOrderId);
+  const [codEnabled, setCodEnabled] = useState(false);
+  const [codStatus, setCodStatus] = useState('Checking COD availability…');
+  useEffect(() => {
+    let active = true;
+    const refresh = () => {
+      if (authStatus !== 'authenticated') return;
+      void loadCodSettings().then(({ settings }) => {
+        if (!active) return;
+        setCodEnabled(settings.codEnabled); setCodStatus('');
+        if (!settings.codEnabled) setPaymentMethod('razorpay');
+      }).catch(() => { if (active) { setCodEnabled(false); setPaymentMethod('razorpay'); setCodStatus('COD availability could not be checked. Online Payment remains available.'); } });
+    };
+    refresh();
+    return () => { active = false; };
+  }, [authStatus]);
 
   useEffect(() => {
     if (authStatus !== 'authenticated') requireAuth('checkout');
@@ -125,11 +142,11 @@ export const CheckoutPage: React.FC = () => {
     }
     submitting.current = true; setIsProcessingPayment(true); setPaymentStage('preparing');
     try {
-      const outcome = await createOrder(address, 'standard', paymentMethod, stage => { if (mounted.current) setPaymentStage(stage); });
+      const outcome = await createOrder(address, 'standard', codEnabled ? paymentMethod : 'razorpay', stage => { if (mounted.current) setPaymentStage(stage); });
       if (!mounted.current) return;
       if (outcome.order) setPaymentOrderId(outcome.order.id);
       const feedback = checkoutFeedback(outcome);
-      showToast(feedback.title, feedback.message, feedback.type);
+      showToast(paymentMethod === 'cod' && outcome.kind === 'error' ? 'COD order not confirmed' : feedback.title, feedback.message, feedback.type);
       if (feedback.navigate && outcome.order) navigate('order-confirmation', undefined, outcome.order.id);
     } catch (error) {
       const message = error instanceof Error ? error.message : 'The order could not be recorded. Please try again.';
@@ -394,11 +411,13 @@ export const CheckoutPage: React.FC = () => {
               </div>
             )}
 
-            {/* Step 3: Online payment */}
+            {/* Step 3: payment method */}
             {step === 3 && (
               <form onSubmit={handlePlaceOrder} className="bg-white border border-[#E6D5B8] rounded-2xl p-6 sm:p-8 shadow-xs space-y-6">
-                <h3 className="font-serif font-bold text-lg text-stone-900 flex items-center gap-2"><Banknote className="w-5 h-5 text-[#8B1E3F]" /> Pay securely with Razorpay</h3>
-                <div className="p-4 bg-amber-50 border border-amber-200 rounded-xl text-xs text-amber-900 space-y-1"><p className="font-bold">Pay securely with Razorpay</p><p className="text-[11px]">Review the delivery address and total before placing the order.</p></div>
+                <h3 className="font-serif font-bold text-lg text-stone-900 flex items-center gap-2"><Banknote className="w-5 h-5 text-[#8B1E3F]" /> Choose how to pay</h3>
+                <PaymentMethodSelector codEnabled={codEnabled} value={paymentMethod} disabled={isProcessingPayment} onChange={setPaymentMethod} />
+                {codStatus && <p role="status" className="text-xs text-stone-600">{codStatus}</p>}
+                <div className="p-4 bg-amber-50 border border-amber-200 rounded-xl text-xs text-amber-900 space-y-1"><p className="font-bold">{paymentMethod === 'cod' && codEnabled ? 'Cash on Delivery selected' : 'Pay securely with Razorpay'}</p><p className="text-[11px]">Review the delivery address and total before placing the order.</p></div>
 
                 <div className="pt-4 flex items-center justify-between border-t border-[#E6D5B8]">
                   <button
@@ -417,11 +436,11 @@ export const CheckoutPage: React.FC = () => {
                     className="bg-[#8B1E3F] hover:bg-[#721C24] text-white text-xs uppercase tracking-widest font-bold px-4 py-4 w-full sm:w-[22rem] min-h-16 justify-center rounded-xl shadow-xl hover:shadow-2xl transition-all disabled:opacity-50 flex items-center gap-2"
                   >
                     {isProcessingPayment ? (
-                      <span role="status">{paymentStage === 'checkout' ? paymentStageText.checkout : <ButtonProgress>{paymentStageText[paymentStage] || 'Preparing secure checkout...'}</ButtonProgress>}</span>
+                      <span role="status">{paymentMethod === 'cod' ? <ButtonProgress>Placing COD order…</ButtonProgress> : paymentStage === 'checkout' ? paymentStageText.checkout : <ButtonProgress>{paymentStageText[paymentStage] || 'Preparing secure checkout...'}</ButtonProgress>}</span>
                     ) : (
                       <>
                         <ShieldCheck className="w-4 h-4 text-[#DFBF77]" />
-                        <span>Pay online - {formatPrice(grandTotal)}</span>
+                        <span>{paymentMethod === 'cod' && codEnabled ? 'Place COD order' : 'Pay online'} - {formatPrice(grandTotal)}</span>
                       </>
                     )}
                   </button>

@@ -18,6 +18,12 @@ async function expect(path, method, auth, data, allowed) {
   const result = await request(path, method, auth, data); checks++;
   assert.equal(result.ok, allowed, `${method} ${path}: ${result.status} ${await result.text()}`);
 }
+// COD controls and history are server-only, including for browser admins.
+for (const auth of ['', uid, other, admin]) {
+  await expect('paymentSettings/control', 'GET', auth, null, false);
+  await expect('paymentSettings/control', 'PATCH', auth, { codEnabled: true, revision: 1 }, false);
+  await expect('paymentSettings/control/history/1', 'PATCH', auth, { codEnabled: true }, false);
+}
 // Pricing remains restricted to the trusted custom-claim admin role.
 const saleWindow = { status: 'published', startsAt: Date.now() - 1000, endsAt: Date.now() + 600000 };
 for (const [id, data] of Object.entries({ active: saleWindow, draft: { ...saleWindow, status: 'draft' }, paused: { ...saleWindow, status: 'paused' }, archived: { ...saleWindow, status: 'archived' }, ended: { ...saleWindow, endsAt: Date.now() - 1 }, future: { ...saleWindow, startsAt: Date.now() + 300000 } })) {

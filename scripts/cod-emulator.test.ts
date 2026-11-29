@@ -1,0 +1,51 @@
+import assert from 'node:assert/strict';
+import { initializeApp } from 'firebase-admin/app';
+import { getFirestore } from 'firebase-admin/firestore';
+import { fixture } from './payment-fixture.js';
+import { CodOrderService, CodSettingsService } from '../server/orders/cod.js';
+import { CancellationService } from '../server/orders/cancellation.js';
+import { fulfilOrder } from '../server/orders/fulfil.js';
+import { PaymentService } from '../server/payments/service.js';
+assert.equal(process.env.FIRESTORE_EMULATOR_HOST, '127.0.0.1:8189', 'Dedicated local emulator only');
+const db = getFirestore(initializeApp({ projectId: 'demo-ab-payments' }, 'cod-local-tests'));
+const f = fixture(10); const item = f.docs.get('products/dress');
+item.data.id = 'cod-local-dress';
+await db.doc('products/cod-local-dress').set(item);
+await db.doc('settings/admin').set(f.docs.get('settings/admin'));
+const request = { ...f.request, intentId: 'cod-emulator-intent-123', items: [{ ...f.request.items[0], productId: 'cod-local-dress' }] };
+const settings = new CodSettingsService(db); const cod = new CodOrderService(db);
+const old = await settings.read(); await settings.set('cod-admin', true, old.revision);
+const cartLine = { cartItemId: 'cod-line', product: { id: 'cod-local-dress' }, selectedColor: 'Red', selectedSize: 'S', isCustomTailored: false, quantity: 3 };
+await db.doc('carts/cod-local-user').set({ ownerId: 'cod-local-user', items: [cartLine] });
+const results = await Promise.all(Array.from({ length: 5 }, () => cod.create('cod-local-user', request, 149900)));
+const id = results[0].order.id;
+assert.ok(results.every(r => r.order.id === id && r.order.paymentStatus === 'Pending'));
+assert.equal((await db.doc('products/cod-local-dress').get()).data()!.data.stockCount, 9);
+assert.equal((await db.doc('carts/cod-local-user').get()).data()!.items[0].quantity, 2);
+assert.equal((await db.doc(`paymentAttempts/${id}`).get()).exists, false);
+const noProvider = new Proxy(f.provider, { get() { throw Error('COD attempted provider access'); } });
+const cancellations = new CancellationService(db, noProvider);
+await fulfilOrder(db, 'cod-admin', id, 'Confirmed');
+await cancellations.request('cod-local-user', id, 'Other');
+await Promise.all([cancellations.review('cod-admin', id, true, 'Approved'), cancellations.review('other-admin', id, true, 'Approved')]);
+assert.equal((await db.doc('products/cod-local-dress').get()).data()!.data.stockCount, 10);
+assert.equal((await db.doc(`orders/${id}`).get()).data()!.data.refund.state, 'NOT_REQUIRED');
+assert.equal((await db.doc(`inventoryReservations/${id}`).get()).data()!.state, 'RESTORED');
+
+// A toggle and new order contend on the same settings transaction snapshot.
+await Promise.allSettled([cod.create('cod-toggle-race', request, 149900), settings.set('cod-admin', false, (await settings.read()).revision)]);
+assert.equal((await settings.read()).codEnabled, false);
+await assert.rejects(cod.create('cod-after-off', request, 149900), /COD_DISABLED/);
+assert.equal((await settings.read()).onlineEnabled, true);
+
+// Real transactional contention: last item and same intent across methods.
+await settings.set('cod-admin', true, (await settings.read()).revision);
+await db.doc('products/cod-local-dress').set({ ...item, data: { ...item.data, stockCount: 1, variantInventory: [{ ...item.data.variantInventory[0], stock: 1 }] } });
+const last = await Promise.allSettled([cod.create('cod-last-a', request, 149900), cod.create('cod-last-b', request, 149900)]);
+assert.equal(last.filter(r => r.status === 'fulfilled').length, 1);
+assert.equal((await db.doc('products/cod-local-dress').get()).data()!.data.stockCount, 0);
+await db.doc('products/cod-local-dress').set({ ...item, data: { ...item.data, stockCount: 5, variantInventory: [{ ...item.data.variantInventory[0], stock: 5 }] } });
+const mixed = await Promise.allSettled([cod.create('cod-mixed-user', request, 149900), new PaymentService(db, f.provider).create('cod-mixed-user', request)]);
+assert.equal(mixed.filter(r => r.status === 'fulfilled').length, 1);
+assert.equal((await db.doc('products/cod-local-dress').get()).data()!.data.stockCount, 4);
+console.log('COD real Firestore: duplicate intent, atomic Cart cleanup, unpaid status, no payment attempt, exact cancellation restore, enablement race, last-item contention and mixed-method conflict passed.');

@@ -215,7 +215,7 @@ export interface AppliedCheckoutCharge extends CheckoutCharge {
   amountINR: number;
 }
 
-// COD is retained for historical records only. New checkout uses Razorpay.
+// Razorpay is always available; COD availability is enforced by the server.
 export type PaymentMethod = 'cod' | 'razorpay';
 export type PaymentState = 'CREATED' | 'PAYMENT_PENDING' | 'AUTHORIZED' | 'PAID' | 'FAILED' | 'EXPIRED' | 'REFUND_PENDING' | 'PARTIALLY_REFUNDED' | 'REFUNDED';
 
@@ -261,6 +261,8 @@ export interface Order {
   paymentStatus: PaymentState | 'Paid' | 'Pending' | 'Failed';
   paymentProvider?: 'cod' | 'razorpay';
   checkoutIntentId?: string;
+  /** New transactional COD orders; absent on historical COD records. */
+  codOrderVersion?: 1;
   amountPaise?: number;
   razorpayOrderId?: string;
   razorpayPaymentId?: string;

@@ -202,6 +202,7 @@ export class PaymentService {
   async reconcile(id: string) {
     let record = (await this.ref('orders', id).get()).data(); requireCondition(record, 'ORDER_NOT_FOUND', 404);
     let order = record.data as Order;
+    requireCondition(order.paymentProvider === 'razorpay', 'ORDER_NOT_FOUND', 404);
     if (!order.razorpayOrderId) {
       const attempt = (await this.ref('paymentAttempts', id).get()).data()!;
       if (this.now() - attempt.startedAt < 30_000) return order;

@@ -115,6 +115,8 @@ service cloud.firestore {
     // Refund controls, confirmations and their history are trusted API only.
     // They must never live in the public/browser-admin-writable settings store.
     match /refundSettings/{path=**} { allow read, write: if false; }
+    // COD enablement and audit history can only be changed through trusted APIs.
+    match /paymentSettings/{path=**} { allow read, write: if false; }
     match /refundReviews/{id} { allow read, write: if false; }
 
     match /users/{userId} {

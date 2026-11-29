@@ -40,6 +40,7 @@ b.onResolve({filter:/hooks\/useCampaignCatalog$/},()=>({path:'campaigns',namespa
 b.onResolve({filter:/firebase\/auth$/},()=>({path:'auth',namespace:'fixture'}));
 b.onResolve({filter:/firebase\/config$/},()=>({path:'config',namespace:'fixture'}));
 b.onResolve({filter:/services\/paymentClient$/},()=>({path:'payments',namespace:'fixture'}));
+b.onResolve({filter:/services\/codClient$/},()=>({path:'cod',namespace:'fixture'}));
 b.onResolve({filter:/services\/cmsRepository$/},()=>({path:'cms',namespace:'fixture'}));
 b.onResolve({filter:/^firebase\/firestore$/},()=>({path:'db',namespace:'fixture'}));
 b.onLoad({filter:/.*/,namespace:'fixture'},({path})=>({resolveDir:process.cwd(),contents:({
@@ -50,6 +51,7 @@ context:`export const useStore=()=>globalThis.viewStore;`,
 auth:`export const startAuthSession=(fn)=>{globalThis.authCallback=fn;return ()=>{}}; export const logoutFirebaseUser=async()=>{globalThis.authCallback(null)}; export const authErrorMessage=(e)=>e.message; export const signInWithEmail=async()=>{}; export const registerWithEmail=async()=>{}; export const requestPasswordReset=async()=>{};`,
 payments:`export const prepareCartCheckout=(uid,r,g)=>globalThis.paymentMock.stableCheckout(uid,r,g); export const retryOrder=()=>{throw Error("Unexpected payment retry in shopping fixture")}; export const paymentStageText={}; export {confirmedPayment} from './src/utils/paymentState'; export const stableCheckout=(uid,r,g)=>globalThis.paymentMock.stableCheckout(uid,r,g); export const checkoutBusinessRequest=(...args)=>globalThis.paymentMock.checkoutBusinessRequest(...args); export const paymentApi=(...args)=>globalThis.paymentMock.paymentApi(...args); export const openPayment=(...args)=>globalThis.paymentMock.openPayment(...args);`,
 config:`export const firestore={}; export const firebaseAuth={currentUser:null};`,
+cod:`export const createCodOrder=(...args)=>globalThis.paymentMock.createCodOrder(...args); export const loadCodSettings=async()=>({settings:{codEnabled:false,onlineEnabled:true,revision:0,updatedAt:null}});`,
 cms:`export const DEFAULT_CMS={checkoutCharges:[],lowStockThreshold:3,banners:[],content:{},contact:{}}; export const cmsRepository={loadPublicCms:async()=>DEFAULT_CMS,subscribeToStoreSettings:()=>()=>{},subscribeToCategories:()=>()=>{},};`,
 db:`export const doc=(_, ...parts)=>({path:parts.join('/')}); export const collection=doc; export const collectionGroup=doc; export const query=(ref)=>ref; export const where=()=>{}; export const serverTimestamp=()=>null;
 export const getDoc=async(ref)=>globalThis.database.snapshot(ref.path); export const getDocs=async()=>({docs:[]});
@@ -290,4 +292,32 @@ test('retained paid selections are explained without inferring Cart payment stat
  assert.equal(h.render().cart[0].quantity,2);assert.equal(database.records.get('carts/A').items[0].quantity,2);
  assert.match(api.retentionNotice(),/Check My Orders for payment status before paying again/);
  await s.removeFromCart(s.cart[0].cartItemId);s=await h.flush();assert.deepEqual(s.cart,[]);h.cleanup();
+});
+
+
+test('COD store dispatch uses the COD API only, preserves unpaid evidence and coalesces repeated submits',async()=>{
+ const h=initialize();let s=await h.session('A');await s.addToCart(product('a'),'','');s=await h.flush();
+ let calls=0,release;
+ paymentFixture(()=>{throw Error('COD opened Razorpay');});
+ paymentMock.paymentApi=()=>{throw Error('COD called online API');};
+ const cod={...pendingPayment,paymentMethod:'cod',paymentProvider:'cod',codOrderVersion:1,paymentStatus:'Pending',razorpayOrderId:undefined,razorpayPaymentId:undefined};
+ paymentMock.createCodOrder=async(request,amount)=>{calls++;assert.equal(amount,10000);assert.equal(request.intentId,'integration-intent');return new Promise(r=>release=r);};
+ const first=s.createOrder({},'standard','cod');const second=s.createOrder({},'standard','cod');
+ assert.equal(first,second);await new Promise(r=>setImmediate(r));assert.equal(calls,1);
+ release({order:cod});assert.equal((await first).kind,'cod-placed');
+ s=await h.flush();assert.equal(s.currentOrder.paymentStatus,'Pending');assert.equal(s.currentOrder.paymentProvider,'cod');
+ assert.equal(s.cart.length,1,'Only trusted backend/listener may remove Cart lines');h.cleanup();
+});
+
+test('COD disabled/ambiguous responses preserve Cart; invalid methods and changed accounts cannot place local orders',async()=>{
+ const h=initialize();let s=await h.session('A');await s.addToCart(product('a'),'','');s=await h.flush();
+ paymentFixture(()=>{throw Error('Unexpected Razorpay');});
+ paymentMock.createCodOrder=async()=>{throw Error('COD is disabled');};
+ assert.equal((await s.createOrder({},'standard','cod')).kind,'error');
+ assert.equal((await s.createOrder({},'standard','free')).kind,'error');
+ assert.equal((await h.flush()).cart.length,1);
+ let release;paymentMock.createCodOrder=()=>new Promise(r=>release=r);
+ const pending=s.createOrder({},'standard','cod');await new Promise(r=>setImmediate(r));
+ await h.session('B');release({order:{...pendingPayment,paymentMethod:'cod',paymentProvider:'cod',codOrderVersion:1,paymentStatus:'Pending'}});
+ assert.equal((await pending).kind,'error');s=await h.flush();assert.equal(s.orders.length,0);h.cleanup();
 });
